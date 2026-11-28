@@ -1,0 +1,104 @@
+# 謎之茶室 mizusalon 隱私權政策 / Privacy Policy
+
+最後更新 / Last updated：2026-11-26
+開發者 / Developer：mshwinfo（個人開發者）
+聯絡信箱 / Contact：mizuhara@mshw.info
+
+
+---
+
+## 繁體中文
+
+### 1. 本應用是什麼
+謎之茶室 mizusalon（以下稱「本應用」）是為 HarmonyOS NEXT 開發的第三方 Telegram 客戶端。本應用非 Telegram 官方應用，與 Telegram 無隸屬關係，亦未獲其背書。本應用使用 Telegram 官方開放的 TDLib 函式庫與公開 API 與 Telegram 伺服器連線。
+
+### 2. 我們收集什麼
+**開發者不收集、不接收、不保存任何使用者資料。** 本應用沒有任何開發者自有的伺服器。
+
+- **帳號與訊息**：您的手機號碼、驗證碼、密碼、聯絡人、對話與訊息內容，只在您的裝置與 Telegram 伺服器之間傳輸，依 Telegram 的隱私權政策（https://telegram.org/privacy）處理。開發者無法存取。
+- **本地資料**：登入狀態、訊息快取、對話列表與下載的媒體檔案儲存在本應用的裝置沙箱目錄，受系統保護，解除安裝即全部刪除。
+- **通話紀錄檔**：通話時，通話元件會在本應用沙箱寫入一份連線除錯紀錄（只含連線狀態與網路資訊，不含聲音或影像內容），每通覆寫、不會自動傳送給任何人，解除安裝即刪除。
+- **裝置資訊**：TDLib 連線時會向 Telegram 回報裝置型號與系統版本（作為 Telegram「已登入裝置」清單的顯示用途），這是 Telegram 協定的必要欄位，開發者不另行收集。
+- **從其他 App 分享進來的內容**：您在其他 App 選擇分享給本應用的文字、照片、影片或檔案，會先複製到本應用沙箱，再只傳送到您選定的對話。
+- **多帳號**：您最多可登入 5 個帳號，各自的資料分開存放在沙箱；App 開著時，其他帳號只用來接收新訊息通知。在設定中登出某個帳號，會請 Telegram 終止該帳號在本裝置的登入階段並刪除它在沙箱裡的資料。
+- **秘密對話**：秘密對話的加密金鑰與訊息只存在您的裝置與對方的裝置，不會同步到您其他已登入的裝置，開發者與 Telegram 都無法讀取。
+- **從其他 App 開啟的連結**：您在瀏覽器或其他 App 點選 t.me / tg: 連結並選擇用本應用開啟時，本應用只取得那一條連結，用來開啟對應的對話或功能。
+- **診斷紀錄**：本應用會把連線錯誤寫進系統的本機日誌（密碼、驗證碼、金鑰等欄位會先遮蔽），只留在您的裝置上，不會傳送給任何人。
+
+### 3. 第三方服務
+- **Telegram**：訊息服務提供者。
+- **翻譯服務**：只有在您點選某則訊息的「翻譯」，或您自行在設定中開啟「自動翻譯」時，訊息文字才會送到您選擇的翻譯提供者（預設為「免費自動」：先用 Telegram 官方翻譯，失敗時改用 Google 翻譯；可改為只用其中一個）。自動翻譯預設關閉，只翻譯您正開著的對話中新收到的訊息。
+- **AppGallery 更新檢查**：本應用會透過華為 AppGallery 的更新服務查詢是否有新版本（啟動後一天最多一次，可在設定中關閉），由華為依其隱私政策處理。
+- **機器人小程式（Mini App）與付款頁**：只有在您點選機器人的按鈕、選單、小程式連結或選單入口（例如錢包等由 Telegram 提供的入口）時，本應用才會在內建瀏覽器開啟該機器人的網頁；第一次開啟某個小程式連結前會先請您確認。開啟時 Telegram 會把您的帳號識別碼、名稱、用戶名與語言等基本資料提供給該小程式；您在網頁中輸入或傳送的資料由該機器人 / 網站經營者依其政策處理，與開發者及 Telegram 無關。付款資料（如卡號）只輸入在付款服務商的網頁，本應用不保存。
+- **系統掃碼（Scan Kit）**：掃描 QR Code 使用 HarmonyOS 系統掃碼畫面，本應用只取得掃描結果的文字；用於登入桌面 / 網頁版時，會在您確認後交由 Telegram 處理。
+- 本應用**不含**廣告 SDK、分析 SDK 或任何追蹤元件。
+
+### 4. 權限用途
+| 權限 | 用途 |
+|---|---|
+| 網路（INTERNET） | 與 Telegram 伺服器連線收發訊息 |
+| 網路狀態（GET_NETWORK_INFO） | 顯示連線中 / 離線狀態 |
+| 通知 | 新訊息以系統通知提醒並顯示未讀角標；首次使用時由系統詢問，可隨時在系統設定關閉 |
+| 麥克風（MICROPHONE） | 只在兩種情況使用：（1）您按下麥克風按鈕錄製語音訊息，錄音存在本應用沙箱，只傳送給您選擇的對話；（2）語音通話、多人通話或群組語音聊天室進行中：1 對 1 與多人通話的聲音經端對端加密後傳給通話對象（經由 Telegram 的中繼伺服器或點對點連線）；群組語音聊天室的聲音經 Telegram 伺服器轉送給聊天室的參與者。本應用不錄製也不保存通話內容。第一次使用時由系統詢問，可隨時在系統設定關閉 |
+| 相機（CAMERA） | 只在兩種情況使用：（1）視訊通話、多人通話或群組語音聊天室中您開啟鏡頭時，畫面傳給通話對象或聊天室的參與者（傳輸方式同麥克風），本應用不錄影也不保存；（2）您錄製「圓形影片」訊息時，錄好的影片存在本應用沙箱，只傳送給您選擇的對話。第一次使用時由系統詢問，可隨時在系統設定關閉 |
+| 位置（APPROXIMATELY_LOCATION、LOCATION） | 只在您於對話中選擇「傳送位置」或機器人要求您分享位置、且您確認後，取得一次目前位置並傳送到該對話；若您選擇「分享即時位置」，在您設定的期間內、本應用開著時每 30 秒更新一次位置給該對話，可隨時按「停止」。本應用不在背景定位、不保存位置紀錄。第一次使用時由系統詢問，可只允許概略位置，也可隨時在系統設定關閉 |
+
+本應用不申請通訊錄或儲存讀取權限。一般拍照與錄影透過系統相機（Camera Picker）進行，本應用只取得您拍下並確認的那一張照片或那一段影片；選取相簿照片透過系統圖片選擇器進行，只取得您當下選定的項目。
+
+### 5. 兒童
+本應用不以 13 歲以下兒童為對象。Telegram 服務條款要求使用者年滿 16 歲（部分地區 13 歲）。
+
+### 6. 資料刪除
+在本應用內「登出」會請 Telegram 伺服器終止本裝置的登入階段並清除本地快取；解除安裝本應用會刪除沙箱內全部資料。您的 Telegram 帳號資料由 Telegram 保管，刪除帳號請依 Telegram 官方流程。
+
+### 7. 變更
+本政策如有變更，會更新上方日期並於應用商店頁面公告。
+
+---
+
+## English
+
+### 1. What this app is
+mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is not an official Telegram app and is not affiliated with or endorsed by Telegram. The App connects to Telegram servers using Telegram's official open-source TDLib library and public API.
+
+### 2. What we collect
+**The developer does not collect, receive or store any user data.** The App has no developer-operated servers.
+
+- **Account and messages**: your phone number, verification codes, password, contacts, chats and message contents travel only between your device and Telegram's servers and are governed by Telegram's Privacy Policy (https://telegram.org/privacy). The developer has no access to them.
+- **Local data**: sign-in state, message cache, chat list and downloaded media are stored in the App's protected sandbox on your device and are deleted when the App is uninstalled.
+- **Call log file**: during a call, the calling component writes a connection debug log to the App sandbox (connection state and network information only, no audio or video). It is overwritten on each call, never sent anywhere automatically, and deleted when the App is uninstalled.
+- **Device information**: when connecting, TDLib reports the device model and OS version to Telegram so the session appears in your Telegram "Active Sessions" list. This is a required field of the Telegram protocol; the developer does not collect it separately.
+- **Content shared from other apps**: text, photos, videos or files you choose to share to the App from other apps are copied into the App sandbox and sent only to the chats you pick.
+- **Multiple accounts**: you can sign in to up to 5 accounts. Each account's data is stored separately in the sandbox; while the App is open, other accounts are used only to receive new-message notifications. Logging an account out in Settings asks Telegram to terminate that account's session on this device and deletes its data from the sandbox.
+- **Secret chats**: encryption keys and messages of secret chats exist only on your device and the other party's device. They are not synced to your other signed-in devices, and neither the developer nor Telegram can read them.
+- **Links opened from other apps**: when you tap a t.me / tg: link in a browser or another app and choose to open it with the App, the App receives only that link and uses it to open the matching chat or feature.
+- **Diagnostic logs**: the App writes connection errors to the system's on-device log (passwords, codes, keys and similar fields are masked first). These logs stay on your device and are never sent anywhere.
+
+### 3. Third-party services
+- **Telegram**: the messaging service provider.
+- **Translation**: message text is sent to the translation provider you selected (by default "Free auto": Telegram's own translation first, falling back to Google Translate; you can pick just one of them instead) only when you tap "Translate" on a message, or when you turn on "Auto-translate" in Settings yourself. Auto-translate is off by default and only covers new incoming messages in the chat you have open.
+- **AppGallery update check**: the App asks Huawei AppGallery's update service whether a newer version exists (at most once a day after launch; can be turned off in Settings). Huawei processes this under its own privacy policy.
+- **Bot Mini Apps and payment pages**: only when you tap a bot's button, menu, Mini App link or a menu entry provided by Telegram (such as a wallet), the App opens that bot's web page in an in-app browser. You are asked to confirm before a Mini App link is opened for the first time. When it opens, Telegram provides that Mini App with basic account data such as your account identifier, name, username and language. Anything you enter or send there is handled by that bot or website operator under its own policy, not by the developer or Telegram. Payment details (such as card numbers) are entered only on the payment provider's page and are not stored by the App.
+- **System QR scanner (Scan Kit)**: QR scanning uses the HarmonyOS system scanner, and the App only receives the decoded text. When used to sign in to Telegram Desktop or Web, it is passed to Telegram only after you confirm.
+- The App contains **no** advertising SDK, analytics SDK or tracking component.
+
+### 4. Permissions
+| Permission | Purpose |
+|---|---|
+| Internet (INTERNET) | Connect to Telegram servers |
+| Network state (GET_NETWORK_INFO) | Show connecting / offline status |
+| Notifications | Deliver new-message notifications and an unread badge; requested by the system on first use and can be turned off in system settings at any time |
+| Microphone (MICROPHONE) | Used only in two cases: (1) while you record a voice message after tapping the microphone button — the recording stays in the App sandbox and is sent only to the chat you choose; (2) during a voice call, group call or group voice chat — audio of one-to-one and group calls is end-to-end encrypted and sent to the other participants (through Telegram relay servers or a peer-to-peer connection); audio of a group voice chat is relayed by Telegram's servers to its participants. The App does not record or store call audio. Requested by the system on first use and can be turned off in system settings at any time |
+| Camera (CAMERA) | Used only in two cases: (1) during a video call, group call or group voice chat while your camera is on — video is sent to the other participants in the same way as audio, and the App does not record or store it; (2) while you record a round video message — the recording stays in the App sandbox and is sent only to the chat you choose. Requested by the system on first use and can be turned off in system settings at any time |
+| Location (APPROXIMATELY_LOCATION, LOCATION) | Used only when you choose "Send location" in a chat, or a bot asks you to share your location, and you confirm: the App gets your current position once and sends it to that chat. If you choose "Share live location", the App updates your position in that chat every 30 seconds while it is open, for the period you chose; you can tap "Stop" at any time. No background location and no location history. Requested by the system on first use; you may allow approximate location only, and can turn it off in system settings at any time |
+
+The App does not request contacts or storage read permissions. Taking regular photos and videos uses the system camera (Camera Picker), and the App only receives the photo or video you take and confirm. Choosing from your gallery uses the system picker and exposes only the items you select.
+
+### 5. Children
+The App is not directed at children under 13. Telegram's Terms of Service require users to be at least 16 (13 in some regions).
+
+### 6. Data deletion
+"Log out" inside the App asks Telegram to terminate this device's session and clears the local cache. Uninstalling the App removes all sandbox data. Your Telegram account data is held by Telegram; to delete your account, follow Telegram's official procedure.
+
+### 7. Changes
+If this policy changes, the date above will be updated and a notice posted on the store listing.
