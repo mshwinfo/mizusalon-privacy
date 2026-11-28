@@ -1,7 +1,9 @@
 # 謎之茶室 mizusalon 隱私權政策 / Privacy Policy
 
 最後更新 / Last updated：2026-11-26
+
 開發者 / Developer：mshwinfo（個人開發者）
+
 聯絡信箱 / Contact：mizuhara@mshw.info
 
 
