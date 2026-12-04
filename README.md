@@ -6,9 +6,60 @@ A native third-party Telegram client for HarmonyOS NEXT.
 > 本應用非 Telegram 官方應用，與 Telegram 無隸屬關係，亦未獲其背書。
 > This app is not an official Telegram app and is not affiliated with or endorsed by Telegram.
 
-## 文件 / Documents
+## 下載 / Download
 
-- [隱私權政策 / Privacy Policy](PRIVACY_POLICY.md)
+在華為應用市場（AppGallery）搜尋「謎之茶室」或「mizusalon」。
+Search for "mizusalon" in HUAWEI AppGallery.
+
+## 簡介
+
+謎之茶室使用 Telegram 官方開放的 TDLib 函式庫與公開 API 連線到 Telegram 服務，介面以 ArkUI 原生打造，不是網頁包裝。
+
+- **原生體驗**：支援系統手勢與深色模式；介面語言繁體中文、English。
+- **登入與帳號**：手機號碼、兩步驗證、QR 碼登入；最多 5 個帳號，可隨時切換；本機密碼鎖。
+- **對話與訊息**：資料夾、群組、頻道、論壇主題、留言串；照片、影片、語音、檔案、貼圖、投票、位置；回覆、轉發、編輯、表情回應、排程與靜音傳送。
+- **通話**：1 對 1 語音 / 視訊通話、多人通話、群組語音聊天室。
+- **秘密對話**：端對端加密，只存在雙方裝置。
+- **機器人與小程式**、**限時動態**、**群組管理**、**訊息翻譯**、中英文之間自動加空格。
+- **隱私**：聊天內容只在您的裝置與 Telegram 伺服器之間傳輸，開發者不收集任何個人資料；不含廣告與第三方追蹤。詳見[隱私權政策](PRIVACY_POLICY.md)。
+- **目前限制**：App 在背景或關閉時不會即時通知新訊息。
+
+## Overview
+
+mizusalon connects to Telegram through Telegram's official open-source TDLib library and public API, with a native ArkUI interface rather than a web wrapper.
+
+- **Native experience**: system gestures and dark mode; Traditional Chinese and English UI.
+- **Sign-in and accounts**: phone number, two-step verification, QR sign-in; up to 5 accounts; local passcode lock.
+- **Chats and messages**: folders, groups, channels, forum topics, comments; photos, videos, voice, files, stickers, polls, locations; reply, forward, edit, reactions, scheduled and silent sending.
+- **Calls**: one-to-one voice and video calls, group calls, group voice chats.
+- **Secret chats**: end-to-end encrypted, stored only on the two devices.
+- **Bots and Mini Apps**, **stories**, **group management**, **message translation**, automatic spacing between CJK and Latin text.
+- **Privacy**: your chats travel only between your device and Telegram's servers; the developer collects no personal data; no ads or third-party tracking. See the [Privacy Policy](PRIVACY_POLICY.md).
+- **Current limitation**: new messages are not notified in real time while the app is in the background or closed.
+
+## 版本紀錄 / Release notes
+
+### 1.1.0
+
+- 聊天：@ 提及一鍵跳轉、跳到指定日期、查看已讀時間與看過的人、轉發可加留言
+- 貼圖推薦、熱門貼圖、傳送骰子等動畫表情
+- 下載清單；從通訊錄尋找朋友（用系統選擇畫面，只送出你勾選的人）
+- 頭像歷史、限時動態封存與精選、相似頻道
+- 自訂通知音效、本機置頂、各帳號未讀數
+- 帳號：生日、隱藏已讀時間、刪除帳號、網路用量
+- 群組：排定語音聊天室、錄製、轉讓擁有權
+
+- Jump to @mentions or a date; read times and viewers; forward with a comment
+- Sticker suggestions, trending stickers, dice
+- Downloads list; find friends from contacts (only the people you pick)
+- Profile photo history, story archive and highlights, similar channels
+- Custom notification sounds, local pins, unread count per account
+- Birthday, hide read time, delete account, network usage
+- Scheduled voice chats, recording, ownership transfer
+
+### 1.0.0（2026-12-02）
+
+首次發布。 / Initial release.
 
 ## 聯絡 / Contact
 
