@@ -1,6 +1,6 @@
 # 謎之茶室 mizusalon 隱私權政策 / Privacy Policy
 
-最後更新 / Last updated：2026-11-26
+最後更新 / Last updated：2026-12-02
 
 開發者 / Developer：mshwinfo（個人開發者）
 
@@ -25,6 +25,7 @@
 - **多帳號**：您最多可登入 5 個帳號，各自的資料分開存放在沙箱；App 開著時，其他帳號只用來接收新訊息通知。在設定中登出某個帳號，會請 Telegram 終止該帳號在本裝置的登入階段並刪除它在沙箱裡的資料。
 - **秘密對話**：秘密對話的加密金鑰與訊息只存在您的裝置與對方的裝置，不會同步到您其他已登入的裝置，開發者與 Telegram 都無法讀取。
 - **從其他 App 開啟的連結**：您在瀏覽器或其他 App 點選 t.me / tg: 連結並選擇用本應用開啟時，本應用只取得那一條連結，用來開啟對應的對話或功能。
+- **從通訊錄尋找朋友**：只有在您於「聯絡人」分頁點選「從通訊錄尋找」時，本應用才會開啟 HarmonyOS 系統的聯絡人選擇畫面，並只取得您在畫面中勾選的聯絡人姓名與電話號碼。這些資料直接傳送到 Telegram 伺服器，用來找出哪些人有 Telegram 帳號，並把他們加入您的 Telegram 聯絡人，依 Telegram 的隱私權政策處理；不會傳送給開發者。本應用不會在背景讀取、上傳或同步您的通訊錄。第一次使用前會先顯示說明；匯入的聯絡人可在本應用的聯絡人資料頁刪除。
 - **診斷紀錄**：本應用會把連線錯誤寫進系統的本機日誌（密碼、驗證碼、金鑰等欄位會先遮蔽），只留在您的裝置上，不會傳送給任何人。
 
 ### 3. 第三方服務
@@ -45,7 +46,7 @@
 | 相機（CAMERA） | 只在兩種情況使用：（1）視訊通話、多人通話或群組語音聊天室中您開啟鏡頭時，畫面傳給通話對象或聊天室的參與者（傳輸方式同麥克風），本應用不錄影也不保存；（2）您錄製「圓形影片」訊息時，錄好的影片存在本應用沙箱，只傳送給您選擇的對話。第一次使用時由系統詢問，可隨時在系統設定關閉 |
 | 位置（APPROXIMATELY_LOCATION、LOCATION） | 只在您於對話中選擇「傳送位置」或機器人要求您分享位置、且您確認後，取得一次目前位置並傳送到該對話；若您選擇「分享即時位置」，在您設定的期間內、本應用開著時每 30 秒更新一次位置給該對話，可隨時按「停止」。本應用不在背景定位、不保存位置紀錄。第一次使用時由系統詢問，可只允許概略位置，也可隨時在系統設定關閉 |
 
-本應用不申請通訊錄或儲存讀取權限。一般拍照與錄影透過系統相機（Camera Picker）進行，本應用只取得您拍下並確認的那一張照片或那一段影片；選取相簿照片透過系統圖片選擇器進行，只取得您當下選定的項目。
+本應用不申請通訊錄或儲存讀取權限。「從通訊錄尋找」使用系統的聯絡人選擇畫面（Contacts Kit），本應用只取得您當下勾選的聯絡人。一般拍照與錄影透過系統相機（Camera Picker）進行，本應用只取得您拍下並確認的那一張照片或那一段影片；選取相簿照片透過系統圖片選擇器進行，只取得您當下選定的項目。
 
 ### 5. 兒童
 本應用不以 13 歲以下兒童為對象。Telegram 服務條款要求使用者年滿 16 歲（部分地區 13 歲）。
@@ -74,6 +75,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 - **Multiple accounts**: you can sign in to up to 5 accounts. Each account's data is stored separately in the sandbox; while the App is open, other accounts are used only to receive new-message notifications. Logging an account out in Settings asks Telegram to terminate that account's session on this device and deletes its data from the sandbox.
 - **Secret chats**: encryption keys and messages of secret chats exist only on your device and the other party's device. They are not synced to your other signed-in devices, and neither the developer nor Telegram can read them.
 - **Links opened from other apps**: when you tap a t.me / tg: link in a browser or another app and choose to open it with the App, the App receives only that link and uses it to open the matching chat or feature.
+- **Finding friends from your contacts**: only when you tap "Find from phone contacts" in the Contacts tab, the App opens the HarmonyOS system contact picker and receives only the names and phone numbers of the contacts you select there. They are sent directly to Telegram's servers so Telegram can find which of them have Telegram accounts, and they are added to your Telegram contacts, governed by Telegram's Privacy Policy. They are never sent to the developer. The App never reads, uploads or syncs your address book in the background. An explanation is shown before the first use; imported contacts can be deleted from their profile page in the App.
 - **Diagnostic logs**: the App writes connection errors to the system's on-device log (passwords, codes, keys and similar fields are masked first). These logs stay on your device and are never sent anywhere.
 
 ### 3. Third-party services
@@ -94,7 +96,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 | Camera (CAMERA) | Used only in two cases: (1) during a video call, group call or group voice chat while your camera is on — video is sent to the other participants in the same way as audio, and the App does not record or store it; (2) while you record a round video message — the recording stays in the App sandbox and is sent only to the chat you choose. Requested by the system on first use and can be turned off in system settings at any time |
 | Location (APPROXIMATELY_LOCATION, LOCATION) | Used only when you choose "Send location" in a chat, or a bot asks you to share your location, and you confirm: the App gets your current position once and sends it to that chat. If you choose "Share live location", the App updates your position in that chat every 30 seconds while it is open, for the period you chose; you can tap "Stop" at any time. No background location and no location history. Requested by the system on first use; you may allow approximate location only, and can turn it off in system settings at any time |
 
-The App does not request contacts or storage read permissions. Taking regular photos and videos uses the system camera (Camera Picker), and the App only receives the photo or video you take and confirm. Choosing from your gallery uses the system picker and exposes only the items you select.
+The App does not request contacts or storage read permissions. "Find from phone contacts" uses the system contact picker (Contacts Kit), and the App only receives the contacts you select at that moment. Taking regular photos and videos uses the system camera (Camera Picker), and the App only receives the photo or video you take and confirm. Choosing from your gallery uses the system picker and exposes only the items you select.
 
 ### 5. Children
 The App is not directed at children under 13. Telegram's Terms of Service require users to be at least 16 (13 in some regions).
