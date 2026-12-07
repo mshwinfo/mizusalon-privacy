@@ -39,7 +39,7 @@ mizusalon connects to Telegram through Telegram's official open-source TDLib lib
 
 ## 版本紀錄 / Release notes
 
-### 1.1.0
+### 1.1.0（2026-12-07）
 
 - 聊天：@ 提及一鍵跳轉、跳到指定日期、查看已讀時間與看過的人、轉發可加留言
 - 貼圖推薦、熱門貼圖、傳送骰子等動畫表情
