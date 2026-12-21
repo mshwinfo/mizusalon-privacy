@@ -80,7 +80,7 @@
   </div>
 
   <div class="card" id="android">
-    <h2>Android 測試版 0.6.0</h2>
+    <h2>Android 測試版 0.7.0</h2>
     <p><strong>適用：Android 8.0 以上的 64 位元（arm64）手機</strong>，以及還能安裝 APK 的鴻蒙 4.x 以下、EMUI 華為手機。
       <strong>鴻蒙 5.0 以上（HarmonyOS NEXT）不能安裝 APK</strong>，請用上方的鴻蒙原生版。</p>
     <p>早期測試版，目前有：</p>
@@ -94,40 +94,44 @@
       <li>在 App 內播影片，GIF 自動播放，圓形影片直接在圓圈裡播；動態貼圖會動</li>
       <li>按住照片 / 影片放大預覽，放開跳出選單；「存到相簿」「另存到手機」（Android 10 以上不需權限）</li>
       <li>影片貼圖（webm）也會動，透明背景正確（Android 9 以上；8.x 是靜態縮圖）</li>
-      <li><strong>新：</strong>新訊息通知（點通知直接開對話；正在看的對話不跳）。Android 13 以上第一次使用會詢問通知權限</li>
-      <li><strong>新：</strong>對話列表右上選單的「背景保持連線」（預設關）：App 在背景也保持連線以收到通知，通知列會常駐一則「保持連線中」；建議同時把 App 設為不做電池最佳化</li>
+      <li>新訊息通知（點通知直接開對話；正在看的對話不跳）。Android 13 以上第一次使用會詢問通知權限</li>
+      <li>對話列表右上選單的「背景保持連線」（預設關）：App 在背景也保持連線以收到通知，通知列會常駐一則「保持連線中」；建議同時把 App 設為不做電池最佳化</li>
+      <li><strong>新：</strong>點對話上方的名字開資料頁（簡介、用戶名、電話、邀請連結；靜音、置頂、加入 / 退出、加入聯絡人、封鎖）；群組成員列表，管理員可設 / 撤管理員、移出成員</li>
+      <li><strong>新：</strong>對話列表右下的鉛筆按鈕：聯絡人（搜尋、以電話新增）、建立群組 / 頻道</li>
     </ul>
     <p>還沒有離線推播：App 被關掉後收不到通知（華為 / EMUI 等手機的省電管理可能會把 App 關掉，需要在手機管家允許背景執行）。通話、動態等陸續補上。</p>
-    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/android-apk/mizusalon-android-0.6.0.apk">⬇ 下載 mizusalon-android-0.6.0.apk</a>
-    <div class="meta">約 53 MB ・ 2026-12-21 ・ SHA-256 <code>e7e4aff462cad0c8bcdc19cb511dcb74fc267935741e3081377cae3ee3a841c9</code></div>
-    <p class="meta"><strong>安裝：</strong>在手機上打開下載的 APK，系統問是否允許安裝未知來源的應用時選允許。已裝 0.1.0～0.5.0 的可以直接覆蓋更新。</p>
+    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/android-apk/mizusalon-android-0.7.0.apk">⬇ 下載 mizusalon-android-0.7.0.apk</a>
+    <div class="meta">約 53 MB ・ 2026-12-21 ・ SHA-256 <code>8f7ea1ad2f4a879b9a0f182e4d8a602fd4bfad66bd9e5fa14c5e7bbcd620ef9e</code></div>
+    <p class="meta"><strong>安裝：</strong>在手機上打開下載的 APK，系統問是否允許安裝未知來源的應用時選允許。已裝 0.1.0～0.6.0 的可以直接覆蓋更新。</p>
     <p class="meta warn"><strong>注意：</strong>測試版使用測試簽章，之後的正式版可能無法直接覆蓋更新，需要先解除安裝舊版再安裝（重新登入即可，訊息都在 Telegram 雲端）。
       秘密對話只存在裝置上，解除安裝會一併刪除。</p>
     <p class="meta"><strong>隱私：</strong>與鴻蒙版相同，訊息只在您的手機與 Telegram 伺服器之間傳輸，開發者不收集任何資料。詳見<a href="../PRIVACY_POLICY.html#android">隱私權政策的 Android 版說明</a>。</p>
     <hr>
-    <p lang="en"><strong>English:</strong> Android test build 0.6.0 for 64-bit (arm64) phones running Android 8.0 or later (HarmonyOS 5.0+ cannot install APKs — use the AppGallery version).
+    <p lang="en"><strong>English:</strong> Android test build 0.7.0 for 64-bit (arm64) phones running Android 8.0 or later (HarmonyOS 5.0+ cannot install APKs — use the AppGallery version).
       Sign-in, chat list and text chats (reply, edit, delete, reactions, forward, multi-select, pin, formatted text and links).
       Photos, albums, videos, GIFs, files, music, voice messages and stickers; a full-screen viewer; in-app voice and music playback; sending photos, videos and files.
       In-app video playback, autoplaying GIFs and round videos, animated stickers, press-and-hold preview, and saving to your gallery (no permission needed on Android 10+).
       Video stickers (webm) animate with correct transparency (Android 9+).
-      New in 0.6.0: new-message notifications (tap to open the chat; Android 13+ asks for permission) and an optional "Stay connected in background" mode in the chat list menu (off by default; shows a persistent notification). No offline push yet: notifications stop once the app is closed. Calls are not available yet. Installs over 0.1.0–0.5.0. Test-signed: a later release may require uninstalling first.</p>
+      New-message notifications (tap to open the chat; Android 13+ asks for permission) and an optional "Stay connected in background" mode in the chat list menu (off by default; shows a persistent notification). No offline push yet: notifications stop once the app is closed.
+      New in 0.7.0: profile pages (tap the chat title) with mute, pin, join / leave, add to contacts and block; group member lists with admin tools; contacts, adding contacts by phone, and creating groups / channels (pencil button). Calls are not available yet. Installs over 0.1.0–0.6.0. Test-signed: a later release may require uninstalling first.</p>
   </div>
 
   <div class="card" id="windows">
-    <h2>Windows 測試版 0.6.0</h2>
+    <h2>Windows 測試版 0.7.0</h2>
     <p><strong>適用：Windows 10 / 11 64 位元（x64）</strong>。免安裝：解壓縮後執行 <code>mizusalon.exe</code>，已內附所需的 Java 執行環境，不用另外安裝。</p>
-    <p>功能與 Android 測試版 0.6.0 相同（登入、對話列表、文字聊天、照片 / 影片 / 檔案 / 語音 / 貼圖、傳送檔案、動態與影片貼圖、按住照片預覽、「另存新檔…」）；視窗夠寬時左邊列表、右邊對話，按 Esc 返回。影片、GIF 與語音用 Windows 預設的程式開啟。<strong>新：</strong>開著 App 時新訊息會跳 Windows 通知，視窗標題與工作列顯示未讀數，右下角系統匣有圖示可叫回視窗；關掉 App 就不會收到通知。通話等還沒有。</p>
-    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/windows-zip/mizusalon-windows-x64-0.6.0.zip">⬇ 下載 mizusalon-windows-x64-0.6.0.zip</a>
-    <div class="meta">約 75 MB ・ 2026-12-21 ・ SHA-256 <code>7b840cd31554d8e0199297f06d068a2bc0be39540eafef1ddcfd9208f91f857e</code></div>
+    <p>功能與 Android 測試版 0.7.0 相同（登入、對話列表、文字聊天、照片 / 影片 / 檔案 / 語音 / 貼圖、傳送檔案、動態與影片貼圖、按住照片預覽、「另存新檔…」）；視窗夠寬時左邊列表、右邊對話，按 Esc 返回。影片、GIF 與語音用 Windows 預設的程式開啟。開著 App 時新訊息會跳 Windows 通知，視窗標題與工作列顯示未讀數，右下角系統匣有圖示可叫回視窗；關掉 App 就不會收到通知。<strong>新：</strong>點對話標題開資料頁與成員列表；聊天列表右下的鉛筆按鈕可看聯絡人、建立群組 / 頻道。通話等還沒有。</p>
+    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/windows-zip/mizusalon-windows-x64-0.7.0.zip">⬇ 下載 mizusalon-windows-x64-0.7.0.zip</a>
+    <div class="meta">約 75 MB ・ 2026-12-21 ・ SHA-256 <code>f6b5eefa90b646f5638f79ddcb944f107c2ae80a63c0d40e99aa740705d3091b</code></div>
     <p class="meta"><strong>使用：</strong>整個資料夾解壓縮到任意位置（例如桌面或 D:\）後執行 <code>mizusalon.exe</code>。程式沒有數位簽章，第一次執行時 Windows SmartScreen 可能顯示「Windows 已保護您的電腦」，按「其他資訊」→「仍要執行」。
       0.3.0 的打包把附帶 Java 的 <code>javaw.exe</code> 數位簽章弄壞了，可能被防毒軟體（例如 PC-cillin）封鎖，請改用 0.3.1 以後的版本；若防毒仍攔截，可把 mizusalon 資料夾加入例外。</p>
     <p class="meta warn"><strong>注意：</strong>這一版還沒有在實體 Windows 電腦上完整測試過，遇到打不開或閃退請到下方 GitHub Issues 回報。
       登入資料存在 <code>%APPDATA%\mizusalon</code>，刪掉此資料夾即登出並清除本機資料。</p>
     <p class="meta"><strong>隱私：</strong>只與 Telegram 伺服器連線，開發者不收集任何資料。詳見<a href="../PRIVACY_POLICY.html#windows">隱私權政策的 Windows 版說明</a>。</p>
     <hr>
-    <p lang="en"><strong>English:</strong> Windows test build 0.6.0 for 64-bit Windows 10 / 11. Portable: unzip and run <code>mizusalon.exe</code> (Java runtime included).
-      Same features as Android 0.6.0 (media, animated and video stickers, press-and-hold preview and "Save as…"; videos, GIFs and voice messages open in the default Windows app).
-      New in 0.6.0: Windows notifications for new messages while the app is running, unread count in the title bar and taskbar, and a tray icon. Unsigned — if SmartScreen appears, choose "More info" → "Run anyway".
+    <p lang="en"><strong>English:</strong> Windows test build 0.7.0 for 64-bit Windows 10 / 11. Portable: unzip and run <code>mizusalon.exe</code> (Java runtime included).
+      Same features as Android 0.7.0 (media, animated and video stickers, press-and-hold preview and "Save as…"; videos, GIFs and voice messages open in the default Windows app).
+      Windows notifications while the app is running, unread count in the title bar and taskbar, and a tray icon.
+      New in 0.7.0: profile pages and member lists (click the chat title), contacts and creating groups / channels (pencil button). Unsigned — if SmartScreen appears, choose "More info" → "Run anyway".
       0.3.1 and later fix a packaging bug in 0.3.0 that broke the digital signature of the bundled <code>javaw.exe</code>, which some antivirus products (e.g. Trend Micro) blocked.
       Not yet fully tested on real Windows PCs; please report problems on GitHub Issues. Data is stored in <code>%APPDATA%\mizusalon</code>.</p>
   </div>
