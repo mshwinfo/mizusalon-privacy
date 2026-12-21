@@ -62,7 +62,8 @@
 ### 8. Android 測試版
 本應用另有 Android 測試版，由開發者在本倉庫的下載頁（https://mshwinfo.github.io/mizusalon-privacy/downloads/ ）以 APK 提供，不經 Google Play。Android 版同樣使用 TDLib 與 Telegram 伺服器連線，上方第 2、5、6 節同樣適用；與鴻蒙版不同的地方：
 - **功能較少**：目前有登入、對話列表、文字聊天（含轉發、釘選、多選），以及照片、影片、檔案、語音、貼圖的顯示與傳送；上方提到的通話、位置、相機、麥克風、通訊錄、翻譯、小程式、更新檢查等，Android 測試版都還沒有，也不會用到。
-- **權限**：只申請網路（INTERNET）、網路狀態（ACCESS_NETWORK_STATE）與通知（POST_NOTIFICATIONS）。通知權限是為之後的新訊息通知預先宣告，目前測試版還不會發通知；Android 13 以上會在需要時由系統詢問。
+- **權限**：只申請網路（INTERNET）、網路狀態（ACCESS_NETWORK_STATE）、通知（POST_NOTIFICATIONS），以及前景服務（FOREGROUND_SERVICE、FOREGROUND_SERVICE_SPECIAL_USE）。通知權限用來顯示新訊息通知，Android 13 以上第一次使用時由系統詢問，可隨時在系統設定關閉。前景服務只在您於對話列表選單打開「背景保持連線」時才啟動（預設關閉），用途是讓 App 在背景時仍與 Telegram 保持連線以收到通知，期間通知列會常駐一則「保持連線中」；開啟時本應用會帶您到系統的電池最佳化設定，是否排除由您決定。
+- **通知**：通知內容（對話名稱、大頭貼、訊息預覽）由本機的 TDLib 產生、只顯示在您的手機上，不經過開發者或任何第三方推播服務。Android 測試版目前沒有離線推播：App 被系統或您關掉後就收不到通知。
 - **傳送照片與檔案**：使用 Android 系統的照片挑選器與檔案選擇器，只有您選取的項目會交給本應用，不需要也不申請讀取相簿或儲存空間的權限。選取的檔案會先複製到應用程式的暫存目錄（cache）再上傳到 Telegram，系統可隨時清除這些暫存檔。
 - **下載與開啟**：收到的照片、影片、檔案下載後存在應用程式私有目錄，影片與 GIF 在 App 內播放。您選擇「用其他程式開啟」時，只把該檔案的暫時讀取權限交給您選的程式（Android FileProvider）。
 - **存到相簿 / 另存到手機**：只有您在選單按下時才會存。Android 10 以上直接寫進手機共用的「Pictures/mizusalon」「Movies/mizusalon」「Music/mizusalon」或「Download/mizusalon」資料夾，不需要也不申請儲存權限；Android 8–9 由系統的存檔畫面讓您選位置。存出去的檔案不再受本應用管理，解除安裝也不會刪除。
@@ -74,7 +75,8 @@
 
 ### 9. Windows 測試版
 本應用另有 Windows 測試版（免安裝 zip），同樣由開發者在本倉庫的下載頁提供，不經 Microsoft Store。Windows 版與 Android 版共用同一套程式，同樣使用 TDLib 與 Telegram 伺服器連線，上方第 2、5、6 節同樣適用；與鴻蒙版不同的地方：
-- **功能較少**：與 Android 測試版相同，目前有登入、對話列表、文字聊天與照片 / 影片 / 檔案 / 語音 / 貼圖；不使用相機、麥克風、位置或通訊錄，也不發系統通知。
+- **功能較少**：與 Android 測試版相同，目前有登入、對話列表、文字聊天與照片 / 影片 / 檔案 / 語音 / 貼圖；不使用相機、麥克風、位置或通訊錄。
+- **通知**：App 開著時，新訊息會以 Windows 通知（系統匣氣泡）顯示，未讀數顯示在視窗標題與工作列；內容由本機的 TDLib 產生，只顯示在您的電腦上，不經過開發者或任何第三方服務。關掉 App 後不會收到通知。
 - **傳送與開啟檔案**：傳送時用 Windows 的檔案對話框，只讀取您選取的檔案並上傳到 Telegram，不另外複製。收到的檔案下載到下方的資料夾；您按「開啟」或播放影片、語音時，會交給 Windows 為該檔案類型設定的預設程式。「另存新檔…」只會把檔案複製到您在存檔對話框選的位置。
 - **本地資料**：存在 `%APPDATA%\mizusalon`（TDLib 資料庫與下載的檔案）。如果您自行輸入 api_id / api_hash，會存在同一資料夾的 `credentials.properties`。刪除該資料夾即清除全部本機資料。
 - **執行環境**：zip 內附 Eclipse Temurin（OpenJDK）精簡版 Java 執行環境，只在本機執行，不會連線到 Oracle、Eclipse 或其他第三方。
@@ -134,7 +136,8 @@ If this policy changes, the date above will be updated and a notice posted on th
 ### 8. Android test build
 The App also has an Android test build, offered by the developer as an APK on this repository's download page (https://mshwinfo.github.io/mizusalon-privacy/downloads/ ), not through Google Play. It also connects to Telegram's servers through TDLib, and sections 2, 5 and 6 above apply to it as well. Differences from the HarmonyOS version:
 - **Fewer features**: currently sign-in, the chat list, text chats (including forward, pin and multi-select), and viewing and sending photos, videos, files, voice messages and stickers. Calls, location, camera, microphone, contacts, translation, Mini Apps and update checks described above are not in the Android test build and are not used.
-- **Permissions**: only Internet (INTERNET), network state (ACCESS_NETWORK_STATE) and notifications (POST_NOTIFICATIONS). The notification permission is declared in advance for future new-message notifications; the current test build does not post notifications yet. On Android 13 and later the system asks when it is needed.
+- **Permissions**: only Internet (INTERNET), network state (ACCESS_NETWORK_STATE), notifications (POST_NOTIFICATIONS) and foreground service (FOREGROUND_SERVICE, FOREGROUND_SERVICE_SPECIAL_USE). The notification permission is used to show new-message notifications; on Android 13 and later the system asks on first use, and you can turn it off in system settings at any time. The foreground service runs only if you turn on "Stay connected in background" in the chat list menu (off by default), so the App keeps its Telegram connection while in the background to receive notifications; while it runs, a persistent "Staying connected" notification is shown. When you turn it on, the App takes you to the system battery-optimization settings; whether to exempt the App is up to you.
+- **Notifications**: notification content (chat name, avatar, message preview) is produced by TDLib on your device and shown only on your phone; it does not pass through the developer or any third-party push service. The Android test build has no offline push yet: once the App is closed by you or the system, no notifications arrive.
 - **Sending photos and files**: the App uses Android's system photo picker and file picker, so only the items you select are handed to the App; it does not need or request permission to read your gallery or storage. Selected files are first copied to the App's cache folder and then uploaded to Telegram; the system may clear these cached copies at any time.
 - **Downloading and opening**: received photos, videos and files are downloaded into app-private storage, and videos and GIFs play inside the App. When you choose to open one in another app, only temporary read access to that file is granted to the app you pick (Android FileProvider).
 - **Save to gallery / Save to phone**: files are saved only when you choose it from the menu. On Android 10 and later they are written to the shared "Pictures/mizusalon", "Movies/mizusalon", "Music/mizusalon" or "Download/mizusalon" folder without requesting any storage permission; on Android 8–9 the system save screen lets you pick the location. Saved copies are no longer managed by the App and are not removed when you uninstall it.
@@ -144,7 +147,8 @@ The App also has an Android test build, offered by the developer as an APK on th
 
 ### 9. Windows test build
 The App also has a Windows test build (portable zip), offered by the developer on this repository's download page, not through the Microsoft Store. It shares its code with the Android version, also connects to Telegram's servers through TDLib, and sections 2, 5 and 6 above apply to it as well. Differences from the HarmonyOS version:
-- **Fewer features**: the same as the Android test build — sign-in, the chat list, text chats and photos / videos / files / voice messages / stickers. It does not use the camera, microphone, location or contacts, and does not post system notifications.
+- **Fewer features**: the same as the Android test build — sign-in, the chat list, text chats and photos / videos / files / voice messages / stickers. It does not use the camera, microphone, location or contacts.
+- **Notifications**: while the App is running, new messages are shown as Windows notifications (tray balloons), and the unread count appears in the window title and taskbar. The content is produced by TDLib on your computer and shown only there; it does not pass through the developer or any third-party service. No notifications arrive once the App is closed.
 - **Sending and opening files**: when sending, the App uses the Windows file dialog and reads only the files you select to upload them to Telegram, without making extra copies. Received files are downloaded into the folder below; when you open a file or play a video or voice message, it is handed to the default Windows app for that file type. "Save as…" only copies the file to the location you choose in the save dialog.
 - **Local data**: stored in `%APPDATA%\mizusalon` (the TDLib database and downloaded files). If you enter your own api_id / api_hash, they are saved in `credentials.properties` in the same folder. Deleting that folder removes all local data.
 - **Runtime**: the zip includes a trimmed Eclipse Temurin (OpenJDK) Java runtime that runs locally only and does not connect to Oracle, Eclipse or any other third party.
