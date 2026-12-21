@@ -61,11 +61,21 @@
 
 ### 8. Android 測試版
 本應用另有 Android 測試版，由開發者在本倉庫的下載頁（https://mshwinfo.github.io/mizusalon-privacy/downloads/ ）以 APK 提供，不經 Google Play。Android 版同樣使用 TDLib 與 Telegram 伺服器連線，上方第 2、5、6 節同樣適用；與鴻蒙版不同的地方：
-- **功能較少**：目前只有登入、對話列表與文字聊天，所以上方提到的通話、位置、相機、麥克風、通訊錄、翻譯、小程式、更新檢查等，Android 測試版都還沒有，也不會用到。
+- **功能較少**：目前只有登入、對話列表與文字聊天（含轉發、釘選、多選），所以上方提到的通話、位置、相機、麥克風、通訊錄、翻譯、小程式、更新檢查等，Android 測試版都還沒有，也不會用到。
 - **權限**：只申請網路（INTERNET）、網路狀態（ACCESS_NETWORK_STATE）與通知（POST_NOTIFICATIONS）。通知權限是為之後的新訊息通知預先宣告，目前測試版還不會發通知；Android 13 以上會在需要時由系統詢問。
 - **本地資料**：存在 Android 的應用程式私有目錄，並關閉 Android 的雲端備份（allowBackup=false），所以不會被備份到 Google 帳號；解除安裝即全部刪除。
 - **第三方服務**：除 Telegram 外不連線到任何第三方服務；不含廣告、分析或追蹤 SDK。
 - 之後 Android 版加上新功能時，會依上方鴻蒙版對應的說明處理資料，並更新本節。
+
+<a id="windows"></a>
+
+### 9. Windows 測試版
+本應用另有 Windows 測試版（免安裝 zip），同樣由開發者在本倉庫的下載頁提供，不經 Microsoft Store。Windows 版與 Android 版共用同一套程式，同樣使用 TDLib 與 Telegram 伺服器連線，上方第 2、5、6 節同樣適用；與鴻蒙版不同的地方：
+- **功能較少**：與 Android 測試版相同，目前只有登入、對話列表與文字聊天；不使用相機、麥克風、位置或通訊錄，也不發系統通知。
+- **本地資料**：存在 `%APPDATA%\mizusalon`（TDLib 資料庫與下載的檔案）。如果您自行輸入 api_id / api_hash，會存在同一資料夾的 `credentials.properties`。刪除該資料夾即清除全部本機資料。
+- **執行環境**：zip 內附 Eclipse Temurin（OpenJDK）精簡版 Java 執行環境，只在本機執行，不會連線到 Oracle、Eclipse 或其他第三方。
+- **第三方服務**：除 Telegram 外不連線到任何第三方服務；不含廣告、分析或追蹤 SDK。
+- 之後 Windows 版加上新功能時，會依上方鴻蒙版對應的說明處理資料，並更新本節。
 
 ---
 
@@ -119,8 +129,16 @@ If this policy changes, the date above will be updated and a notice posted on th
 
 ### 8. Android test build
 The App also has an Android test build, offered by the developer as an APK on this repository's download page (https://mshwinfo.github.io/mizusalon-privacy/downloads/ ), not through Google Play. It also connects to Telegram's servers through TDLib, and sections 2, 5 and 6 above apply to it as well. Differences from the HarmonyOS version:
-- **Fewer features**: currently only sign-in, the chat list and text chats. Calls, location, camera, microphone, contacts, translation, Mini Apps and update checks described above are not in the Android test build and are not used.
+- **Fewer features**: currently only sign-in, the chat list and text chats (including forward, pin and multi-select). Calls, location, camera, microphone, contacts, translation, Mini Apps and update checks described above are not in the Android test build and are not used.
 - **Permissions**: only Internet (INTERNET), network state (ACCESS_NETWORK_STATE) and notifications (POST_NOTIFICATIONS). The notification permission is declared in advance for future new-message notifications; the current test build does not post notifications yet. On Android 13 and later the system asks when it is needed.
 - **Local data**: stored in Android's app-private storage with Android cloud backup turned off (allowBackup=false), so it is not backed up to your Google account; uninstalling removes all of it.
 - **Third-party services**: none other than Telegram; no ads, analytics or tracking SDKs.
 - When features are added to the Android version, data will be handled as described for the corresponding HarmonyOS features above, and this section will be updated.
+
+### 9. Windows test build
+The App also has a Windows test build (portable zip), offered by the developer on this repository's download page, not through the Microsoft Store. It shares its code with the Android version, also connects to Telegram's servers through TDLib, and sections 2, 5 and 6 above apply to it as well. Differences from the HarmonyOS version:
+- **Fewer features**: the same as the Android test build — sign-in, the chat list and text chats only. It does not use the camera, microphone, location or contacts, and does not post system notifications.
+- **Local data**: stored in `%APPDATA%\mizusalon` (the TDLib database and downloaded files). If you enter your own api_id / api_hash, they are saved in `credentials.properties` in the same folder. Deleting that folder removes all local data.
+- **Runtime**: the zip includes a trimmed Eclipse Temurin (OpenJDK) Java runtime that runs locally only and does not connect to Oracle, Eclipse or any other third party.
+- **Third-party services**: none other than Telegram; no ads, analytics or tracking SDKs.
+- When features are added to the Windows version, data will be handled as described for the corresponding HarmonyOS features above, and this section will be updated.
