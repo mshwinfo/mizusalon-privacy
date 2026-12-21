@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>謎之茶室 mizusalon — 下載 Downloads</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #666666;
+    --border: #e5e5e5;
+    --accent: #0a59f7;
+    --card: #f7f8fa;
+    --warn: #b45309;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181c;
+      --fg: #e8e8e8;
+      --muted: #9a9a9a;
+      --border: #2a2d33;
+      --accent: #6ea8ff;
+      --card: #1e2126;
+      --warn: #f59e0b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, "PingFang TC", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 32px; }
+  a { color: var(--accent); }
+  code { word-break: break-all; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+  }
+  .card h2 { font-size: 1.1rem; margin: 0 0 6px; }
+  .card p, .card li { font-size: 0.92rem; color: var(--muted); }
+  .card p { margin: 0 0 12px; }
+  .card ul { margin: 0 0 12px; padding-left: 1.3em; }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 999px;
+  }
+  .meta { font-size: 0.8rem; color: var(--muted); margin-top: 8px; }
+  .warn { color: var(--warn) !important; }
+  .foot { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>謎之茶室 mizusalon</h1>
+  <p class="subtitle">第三方 Telegram 客戶端・下載 Downloads<br>
+    本應用非 Telegram 官方應用，與 Telegram 無隸屬關係。Not an official Telegram app.</p>
+
+  <div class="card" id="harmonyos">
+    <h2>鴻蒙 HarmonyOS 5.0 以上（純血鴻蒙）</h2>
+    <p>請到華為應用市場（AppGallery）搜尋「謎之茶室」或「mizusalon」，安裝鴻蒙原生版。功能最完整。</p>
+    <p>Search for "mizusalon" in HUAWEI AppGallery.</p>
+  </div>
+
+  <div class="card" id="android">
+    <h2>Android 測試版 0.1.0</h2>
+    <p><strong>適用：Android 8.0 以上的 64 位元（arm64）手機</strong>，以及還能安裝 APK 的鴻蒙 4.x 以下、EMUI 華為手機。
+      <strong>鴻蒙 5.0 以上（HarmonyOS NEXT）不能安裝 APK</strong>，請用上方的鴻蒙原生版。</p>
+    <p>這是早期測試版，目前只有：</p>
+    <ul>
+      <li>登入（手機號碼、驗證碼、兩步驗證、QR 碼）</li>
+      <li>對話列表（資料夾、封存、未讀、置頂、靜音、草稿）</li>
+      <li>聊天：文字訊息的收發、回覆、編輯、刪除、已讀、表情回應</li>
+    </ul>
+    <p>照片、影片、語音、貼圖、通知、通話等還沒有，會陸續補上。</p>
+    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/android-apk/mizusalon-android-0.1.0.apk">⬇ 下載 mizusalon-android-0.1.0.apk</a>
+    <div class="meta">約 52 MB ・ 2026-12-21 ・ SHA-256 <code>50a8e8760c74b7f407801f025f145cb997b6413e3d798c8ea6cc6a4316dc94a0</code></div>
+    <p class="meta"><strong>安裝：</strong>在手機上打開下載的 APK，系統問是否允許安裝未知來源的應用時選允許。</p>
+    <p class="meta warn"><strong>注意：</strong>測試版使用測試簽章，之後的正式版可能無法直接覆蓋更新，需要先解除安裝舊版再安裝（重新登入即可，訊息都在 Telegram 雲端）。
+      秘密對話只存在裝置上，解除安裝會一併刪除。</p>
+    <p class="meta"><strong>隱私：</strong>與鴻蒙版相同，訊息只在您的手機與 Telegram 伺服器之間傳輸，開發者不收集任何資料。詳見<a href="../PRIVACY_POLICY.html#android">隱私權政策的 Android 版說明</a>。</p>
+  </div>
+
+  <div class="card" id="android-en">
+    <h2>Android test build 0.1.0 (English)</h2>
+    <p>For 64-bit (arm64) phones running Android 8.0 or later. HarmonyOS 5.0+ (NEXT) cannot install APKs — use the AppGallery version.
+      Early test build: sign-in, chat list and text chats only; media, notifications and calls are not available yet.</p>
+    <p class="warn">Test-signed: a later release may require uninstalling this build first. Secret chats are stored on the device only and are removed on uninstall.</p>
+    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/android-apk/mizusalon-android-0.1.0.apk">⬇ Download APK</a>
+  </div>
+
+  <p class="foot">
+    <a href="../">首頁 Home</a> ・
+    <a href="../PRIVACY_POLICY.html">隱私權政策 Privacy Policy</a> ・
+    <a href="https://github.com/mshwinfo/mizusalon-privacy/issues">問題回報 GitHub Issues</a>
+  </p>
+</div>
+</body>
+</html>
