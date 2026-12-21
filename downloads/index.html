@@ -107,18 +107,20 @@
   </div>
 
   <div class="card" id="windows">
-    <h2>Windows 測試版 0.3.0</h2>
+    <h2>Windows 測試版 0.3.1</h2>
     <p><strong>適用：Windows 10 / 11 64 位元（x64）</strong>。免安裝：解壓縮後執行 <code>mizusalon.exe</code>，已內附所需的 Java 執行環境，不用另外安裝。</p>
     <p>功能與 Android 測試版 0.3.0 相同（登入、對話列表、文字聊天、照片 / 影片 / 檔案 / 語音 / 貼圖、傳送檔案）；視窗夠寬時左邊列表、右邊對話，按 Esc 返回。影片、GIF 與語音用 Windows 預設的程式開啟；通知、通話等還沒有。</p>
-    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/windows-zip/mizusalon-windows-x64-0.3.0.zip">⬇ 下載 mizusalon-windows-x64-0.3.0.zip</a>
-    <div class="meta">約 74 MB ・ 2026-12-21 ・ SHA-256 <code>2990a908ef5fc471eeb6004ea527360a94fac87ec779302054906127ad9565fd</code></div>
-    <p class="meta"><strong>使用：</strong>整個資料夾解壓縮到任意位置（例如桌面或 D:\）後執行 <code>mizusalon.exe</code>。程式沒有數位簽章，第一次執行時 Windows SmartScreen 可能顯示「Windows 已保護您的電腦」，按「其他資訊」→「仍要執行」。</p>
+    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/windows-zip/mizusalon-windows-x64-0.3.1.zip">⬇ 下載 mizusalon-windows-x64-0.3.1.zip</a>
+    <div class="meta">約 74 MB ・ 2026-12-21 ・ SHA-256 <code>176a8048fe681c4115b5f4905f19f8491d4368486f1a757f1e1ea5d4937d83b3</code></div>
+    <p class="meta"><strong>使用：</strong>整個資料夾解壓縮到任意位置（例如桌面或 D:\）後執行 <code>mizusalon.exe</code>。程式沒有數位簽章，第一次執行時 Windows SmartScreen 可能顯示「Windows 已保護您的電腦」，按「其他資訊」→「仍要執行」。
+      0.3.0 的打包把附帶 Java 的 <code>javaw.exe</code> 數位簽章弄壞了，可能被防毒軟體（例如 PC-cillin）封鎖，請改用 0.3.1；若防毒仍攔截，可把 mizusalon 資料夾加入例外。</p>
     <p class="meta warn"><strong>注意：</strong>這一版還沒有在實體 Windows 電腦上完整測試過，遇到打不開或閃退請到下方 GitHub Issues 回報。
       登入資料存在 <code>%APPDATA%\mizusalon</code>，刪掉此資料夾即登出並清除本機資料。</p>
     <p class="meta"><strong>隱私：</strong>只與 Telegram 伺服器連線，開發者不收集任何資料。詳見<a href="../PRIVACY_POLICY.html#windows">隱私權政策的 Windows 版說明</a>。</p>
     <hr>
-    <p lang="en"><strong>English:</strong> Windows test build 0.3.0 for 64-bit Windows 10 / 11. Portable: unzip and run <code>mizusalon.exe</code> (Java runtime included).
+    <p lang="en"><strong>English:</strong> Windows test build 0.3.1 for 64-bit Windows 10 / 11. Portable: unzip and run <code>mizusalon.exe</code> (Java runtime included).
       Same features as Android 0.3.0 (media included; videos, GIFs and voice messages open in the default Windows app). Unsigned — if SmartScreen appears, choose "More info" → "Run anyway".
+      0.3.1 fixes a packaging bug in 0.3.0 that broke the digital signature of the bundled <code>javaw.exe</code>, which some antivirus products (e.g. Trend Micro) blocked.
       Not yet fully tested on real Windows PCs; please report problems on GitHub Issues. Data is stored in <code>%APPDATA%\mizusalon</code>.</p>
   </div>
 
