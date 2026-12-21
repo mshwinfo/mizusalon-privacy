@@ -1,6 +1,6 @@
 # 謎之茶室 mizusalon 隱私權政策 / Privacy Policy
 
-最後更新 / Last updated：2026-12-02
+最後更新 / Last updated：2026-12-21
 
 開發者 / Developer：mshwinfo（個人開發者）
 
@@ -57,6 +57,16 @@
 ### 7. 變更
 本政策如有變更，會更新上方日期並於應用商店頁面公告。
 
+<a id="android"></a>
+
+### 8. Android 測試版
+本應用另有 Android 測試版，由開發者在本倉庫的下載頁（https://mshwinfo.github.io/mizusalon-privacy/downloads/ ）以 APK 提供，不經 Google Play。Android 版同樣使用 TDLib 與 Telegram 伺服器連線，上方第 2、5、6 節同樣適用；與鴻蒙版不同的地方：
+- **功能較少**：目前只有登入、對話列表與文字聊天，所以上方提到的通話、位置、相機、麥克風、通訊錄、翻譯、小程式、更新檢查等，Android 測試版都還沒有，也不會用到。
+- **權限**：只申請網路（INTERNET）、網路狀態（ACCESS_NETWORK_STATE）與通知（POST_NOTIFICATIONS）。通知權限是為之後的新訊息通知預先宣告，目前測試版還不會發通知；Android 13 以上會在需要時由系統詢問。
+- **本地資料**：存在 Android 的應用程式私有目錄，並關閉 Android 的雲端備份（allowBackup=false），所以不會被備份到 Google 帳號；解除安裝即全部刪除。
+- **第三方服務**：除 Telegram 外不連線到任何第三方服務；不含廣告、分析或追蹤 SDK。
+- 之後 Android 版加上新功能時，會依上方鴻蒙版對應的說明處理資料，並更新本節。
+
 ---
 
 ## English
@@ -106,3 +116,11 @@ The App is not directed at children under 13. Telegram's Terms of Service requir
 
 ### 7. Changes
 If this policy changes, the date above will be updated and a notice posted on the store listing.
+
+### 8. Android test build
+The App also has an Android test build, offered by the developer as an APK on this repository's download page (https://mshwinfo.github.io/mizusalon-privacy/downloads/ ), not through Google Play. It also connects to Telegram's servers through TDLib, and sections 2, 5 and 6 above apply to it as well. Differences from the HarmonyOS version:
+- **Fewer features**: currently only sign-in, the chat list and text chats. Calls, location, camera, microphone, contacts, translation, Mini Apps and update checks described above are not in the Android test build and are not used.
+- **Permissions**: only Internet (INTERNET), network state (ACCESS_NETWORK_STATE) and notifications (POST_NOTIFICATIONS). The notification permission is declared in advance for future new-message notifications; the current test build does not post notifications yet. On Android 13 and later the system asks when it is needed.
+- **Local data**: stored in Android's app-private storage with Android cloud backup turned off (allowBackup=false), so it is not backed up to your Google account; uninstalling removes all of it.
+- **Third-party services**: none other than Telegram; no ads, analytics or tracking SDKs.
+- When features are added to the Android version, data will be handled as described for the corresponding HarmonyOS features above, and this section will be updated.

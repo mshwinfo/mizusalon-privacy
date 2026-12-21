@@ -11,6 +11,10 @@ A native third-party Telegram client for HarmonyOS NEXT.
 在華為應用市場（AppGallery）搜尋「謎之茶室」或「mizusalon」。
 Search for "mizusalon" in HUAWEI AppGallery.
 
+**Android 測試版**（Android 8.0 以上；目前只有登入、對話列表與文字聊天）：
+https://mshwinfo.github.io/mizusalon-privacy/downloads/
+**Android test build** (Android 8.0+; sign-in, chat list and text chats only): see the download page above.
+
 ## 簡介
 
 謎之茶室使用 Telegram 官方開放的 TDLib 函式庫與公開 API 連線到 Telegram 服務，介面以 ArkUI 原生打造，不是網頁包裝。
