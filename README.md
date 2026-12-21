@@ -8,8 +8,8 @@ A native third-party Telegram client for HarmonyOS NEXT.
 
 ## 下載 / Download
 
-在華為應用市場（AppGallery）搜尋「謎之茶室」或「mizusalon」。
-Search for "mizusalon" in HUAWEI AppGallery.
+**鴻蒙版**：[華為應用市場（AppGallery）](https://appgallery.huawei.com/app/detail?id=net.mshwinfo.mizusalon&channelId=SHARE&source=appshare)，或在應用市場搜尋「謎之茶室」或「mizusalon」。
+**HarmonyOS**: [HUAWEI AppGallery](https://appgallery.huawei.com/app/detail?id=net.mshwinfo.mizusalon&channelId=SHARE&source=appshare), or search for "mizusalon" there.
 
 **Android 測試版**（Android 8.0 以上；目前只有登入、對話列表與文字聊天）：
 https://mshwinfo.github.io/mizusalon-privacy/downloads/
