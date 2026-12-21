@@ -80,7 +80,7 @@
   </div>
 
   <div class="card" id="android">
-    <h2>Android 測試版 0.4.0</h2>
+    <h2>Android 測試版 0.5.0</h2>
     <p><strong>適用：Android 8.0 以上的 64 位元（arm64）手機</strong>，以及還能安裝 APK 的鴻蒙 4.x 以下、EMUI 華為手機。
       <strong>鴻蒙 5.0 以上（HarmonyOS NEXT）不能安裝 APK</strong>，請用上方的鴻蒙原生版。</p>
     <p>早期測試版，目前有：</p>
@@ -91,38 +91,39 @@
       <li>文字格式與連結、跳到回覆的訊息、@ 提及跳轉、對方上線 / 正在輸入</li>
       <li>照片、相簿、影片、GIF、檔案、音樂、語音、貼圖；全螢幕看圖（左右切換、縮放）；在 App 內播放語音與音樂</li>
       <li>傳送照片、影片（多張自動組成相簿）與檔案</li>
-      <li><strong>新：</strong>在 App 內播影片，GIF 自動播放，圓形影片直接在圓圈裡播；動態貼圖會動</li>
-      <li><strong>新：</strong>按住照片 / 影片放大預覽，放開跳出選單；「存到相簿」「另存到手機」（Android 10 以上不需權限）</li>
+      <li>在 App 內播影片，GIF 自動播放，圓形影片直接在圓圈裡播；動態貼圖會動</li>
+      <li>按住照片 / 影片放大預覽，放開跳出選單；「存到相簿」「另存到手機」（Android 10 以上不需權限）</li>
+      <li><strong>新：</strong>影片貼圖（webm）也會動了，透明背景正確（Android 9 以上；8.x 仍是靜態縮圖）</li>
     </ul>
-    <p>影片貼圖（webm）還不會動；通知、通話等還沒有，會陸續補上。</p>
-    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/android-apk/mizusalon-android-0.4.0.apk">⬇ 下載 mizusalon-android-0.4.0.apk</a>
-    <div class="meta">約 52 MB ・ 2026-12-21 ・ SHA-256 <code>bb968252af403ee7a28d63df528105a61e5c61eb639f0bf5597326abdda228ea</code></div>
-    <p class="meta"><strong>安裝：</strong>在手機上打開下載的 APK，系統問是否允許安裝未知來源的應用時選允許。已裝 0.1.0～0.3.0 的可以直接覆蓋更新。</p>
+    <p>通知、通話等還沒有，會陸續補上。</p>
+    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/android-apk/mizusalon-android-0.5.0.apk">⬇ 下載 mizusalon-android-0.5.0.apk</a>
+    <div class="meta">約 53 MB ・ 2026-12-21 ・ SHA-256 <code>a73ad979a7151ce60b86d88dcd034935a497567cdf5608b370ae74c998274dfd</code></div>
+    <p class="meta"><strong>安裝：</strong>在手機上打開下載的 APK，系統問是否允許安裝未知來源的應用時選允許。已裝 0.1.0～0.4.0 的可以直接覆蓋更新。</p>
     <p class="meta warn"><strong>注意：</strong>測試版使用測試簽章，之後的正式版可能無法直接覆蓋更新，需要先解除安裝舊版再安裝（重新登入即可，訊息都在 Telegram 雲端）。
       秘密對話只存在裝置上，解除安裝會一併刪除。</p>
     <p class="meta"><strong>隱私：</strong>與鴻蒙版相同，訊息只在您的手機與 Telegram 伺服器之間傳輸，開發者不收集任何資料。詳見<a href="../PRIVACY_POLICY.html#android">隱私權政策的 Android 版說明</a>。</p>
     <hr>
-    <p lang="en"><strong>English:</strong> Android test build 0.4.0 for 64-bit (arm64) phones running Android 8.0 or later (HarmonyOS 5.0+ cannot install APKs — use the AppGallery version).
+    <p lang="en"><strong>English:</strong> Android test build 0.5.0 for 64-bit (arm64) phones running Android 8.0 or later (HarmonyOS 5.0+ cannot install APKs — use the AppGallery version).
       Sign-in, chat list and text chats (reply, edit, delete, reactions, forward, multi-select, pin, formatted text and links).
       Photos, albums, videos, GIFs, files, music, voice messages and stickers; a full-screen viewer; in-app voice and music playback; sending photos, videos and files.
-      New in 0.4.0: in-app video playback, autoplaying GIFs and round videos, animated stickers, press-and-hold preview, and saving to your gallery (no permission needed on Android 10+).
-      Video stickers (webm) don't animate yet; notifications and calls are not available yet. Installs over 0.1.0–0.3.0. Test-signed: a later release may require uninstalling first.</p>
+      In-app video playback, autoplaying GIFs and round videos, animated stickers, press-and-hold preview, and saving to your gallery (no permission needed on Android 10+).
+      New in 0.5.0: video stickers (webm) animate too, with correct transparency (Android 9+). Notifications and calls are not available yet. Installs over 0.1.0–0.4.0. Test-signed: a later release may require uninstalling first.</p>
   </div>
 
   <div class="card" id="windows">
-    <h2>Windows 測試版 0.4.0</h2>
+    <h2>Windows 測試版 0.5.0</h2>
     <p><strong>適用：Windows 10 / 11 64 位元（x64）</strong>。免安裝：解壓縮後執行 <code>mizusalon.exe</code>，已內附所需的 Java 執行環境，不用另外安裝。</p>
-    <p>功能與 Android 測試版 0.4.0 相同（登入、對話列表、文字聊天、照片 / 影片 / 檔案 / 語音 / 貼圖、傳送檔案；新：動態貼圖會動、按住照片預覽、「另存新檔…」）；視窗夠寬時左邊列表、右邊對話，按 Esc 返回。影片、GIF 與語音用 Windows 預設的程式開啟；通知、通話等還沒有。</p>
-    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/windows-zip/mizusalon-windows-x64-0.4.0.zip">⬇ 下載 mizusalon-windows-x64-0.4.0.zip</a>
-    <div class="meta">約 74 MB ・ 2026-12-21 ・ SHA-256 <code>39986385f019ee8de258f938cd2f92b59c614a5e53dabb72f999dd3e5fbd0555</code></div>
+    <p>功能與 Android 測試版 0.5.0 相同（登入、對話列表、文字聊天、照片 / 影片 / 檔案 / 語音 / 貼圖、傳送檔案、動態貼圖、按住照片預覽、「另存新檔…」；新：影片貼圖也會動）；視窗夠寬時左邊列表、右邊對話，按 Esc 返回。影片、GIF 與語音用 Windows 預設的程式開啟；通知、通話等還沒有。</p>
+    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/windows-zip/mizusalon-windows-x64-0.5.0.zip">⬇ 下載 mizusalon-windows-x64-0.5.0.zip</a>
+    <div class="meta">約 75 MB ・ 2026-12-21 ・ SHA-256 <code>703766b2993d1335f72f9f1fddee6d68c225b60aae4e044efe875d8da01f317a</code></div>
     <p class="meta"><strong>使用：</strong>整個資料夾解壓縮到任意位置（例如桌面或 D:\）後執行 <code>mizusalon.exe</code>。程式沒有數位簽章，第一次執行時 Windows SmartScreen 可能顯示「Windows 已保護您的電腦」，按「其他資訊」→「仍要執行」。
       0.3.0 的打包把附帶 Java 的 <code>javaw.exe</code> 數位簽章弄壞了，可能被防毒軟體（例如 PC-cillin）封鎖，請改用 0.3.1 以後的版本；若防毒仍攔截，可把 mizusalon 資料夾加入例外。</p>
     <p class="meta warn"><strong>注意：</strong>這一版還沒有在實體 Windows 電腦上完整測試過，遇到打不開或閃退請到下方 GitHub Issues 回報。
       登入資料存在 <code>%APPDATA%\mizusalon</code>，刪掉此資料夾即登出並清除本機資料。</p>
     <p class="meta"><strong>隱私：</strong>只與 Telegram 伺服器連線，開發者不收集任何資料。詳見<a href="../PRIVACY_POLICY.html#windows">隱私權政策的 Windows 版說明</a>。</p>
     <hr>
-    <p lang="en"><strong>English:</strong> Windows test build 0.4.0 for 64-bit Windows 10 / 11. Portable: unzip and run <code>mizusalon.exe</code> (Java runtime included).
-      Same features as Android 0.4.0 (media, animated stickers, press-and-hold preview and "Save as…"; videos, GIFs and voice messages open in the default Windows app). Unsigned — if SmartScreen appears, choose "More info" → "Run anyway".
+    <p lang="en"><strong>English:</strong> Windows test build 0.5.0 for 64-bit Windows 10 / 11. Portable: unzip and run <code>mizusalon.exe</code> (Java runtime included).
+      Same features as Android 0.5.0 (media, animated and video stickers, press-and-hold preview and "Save as…"; videos, GIFs and voice messages open in the default Windows app). Unsigned — if SmartScreen appears, choose "More info" → "Run anyway".
       0.3.1 and later fix a packaging bug in 0.3.0 that broke the digital signature of the bundled <code>javaw.exe</code>, which some antivirus products (e.g. Trend Micro) blocked.
       Not yet fully tested on real Windows PCs; please report problems on GitHub Issues. Data is stored in <code>%APPDATA%\mizusalon</code>.</p>
   </div>
