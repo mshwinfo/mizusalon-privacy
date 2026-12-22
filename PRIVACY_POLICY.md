@@ -19,6 +19,7 @@
 
 - **帳號與訊息**：您的手機號碼、驗證碼、密碼、聯絡人、對話與訊息內容，只在您的裝置與 Telegram 伺服器之間傳輸，依 Telegram 的隱私權政策（https://telegram.org/privacy）處理。開發者無法存取。
 - **本地資料**：登入狀態、訊息快取、對話列表與下載的媒體檔案儲存在本應用的裝置沙箱目錄，受系統保護，解除安裝即全部刪除。
+- **保留對方刪除的訊息**（設定 → 謎之茶室功能 → 聊天進階，預設關閉）：打開後，對方刪除的訊息會把原始內容另存在本應用的裝置沙箱（每個對話最多 300 則），重新進對話仍看得到並標示「對方已刪除（本機保留）」。只存在您這支手機、不會上傳；您可長按該訊息刪除，清空歷史記錄、刪除對話、登出或解除安裝時一併刪除。
 - **通話紀錄檔**：通話時，通話元件會在本應用沙箱寫入一份連線除錯紀錄（只含連線狀態與網路資訊，不含聲音或影像內容），每通覆寫、不會自動傳送給任何人，解除安裝即刪除。
 - **裝置資訊**：TDLib 連線時會向 Telegram 回報裝置型號與系統版本（作為 Telegram「已登入裝置」清單的顯示用途），這是 Telegram 協定的必要欄位，開發者不另行收集。
 - **從其他 App 分享進來的內容**：您在其他 App 選擇分享給本應用的文字、照片、影片或檔案，會先複製到本應用沙箱，再只傳送到您選定的對話。
@@ -110,6 +111,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 
 - **Account and messages**: your phone number, verification codes, password, contacts, chats and message contents travel only between your device and Telegram's servers and are governed by Telegram's Privacy Policy (https://telegram.org/privacy). The developer has no access to them.
 - **Local data**: sign-in state, message cache, chat list and downloaded media are stored in the App's protected sandbox on your device and are deleted when the App is uninstalled.
+- **Keep messages deleted by others** (Settings → mizusalon features → Advanced chat, off by default): when on, a message someone else deletes is saved with its original content in the App's sandbox on your device (up to 300 per chat), so it stays visible, marked "Deleted by sender (kept on this device)", after you reopen the chat. It stays on your phone only and is never uploaded; you can delete it with a long press, and it is removed when you clear the chat history, delete the chat, sign out or uninstall the App.
 - **Call log file**: during a call, the calling component writes a connection debug log to the App sandbox (connection state and network information only, no audio or video). It is overwritten on each call, never sent anywhere automatically, and deleted when the App is uninstalled.
 - **Device information**: when connecting, TDLib reports the device model and OS version to Telegram so the session appears in your Telegram "Active Sessions" list. This is a required field of the Telegram protocol; the developer does not collect it separately.
 - **Content shared from other apps**: text, photos, videos or files you choose to share to the App from other apps are copied into the App sandbox and sent only to the chats you pick.
