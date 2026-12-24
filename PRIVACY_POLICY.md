@@ -24,7 +24,7 @@
 - **裝置資訊**：TDLib 連線時會向 Telegram 回報裝置型號與系統版本（作為 Telegram「已登入裝置」清單的顯示用途），這是 Telegram 協定的必要欄位，開發者不另行收集。
 - **從其他 App 分享進來的內容**：您在其他 App 選擇分享給本應用的文字、照片、影片或檔案，會先複製到本應用沙箱，再只傳送到您選定的對話。
 - **多帳號**：您最多可登入 5 個帳號，各自的資料分開存放在沙箱；App 開著時，其他帳號只用來接收新訊息通知。在設定中登出某個帳號，會請 Telegram 終止該帳號在本裝置的登入階段並刪除它在沙箱裡的資料。
-- **秘密對話**：秘密對話的加密金鑰與訊息只存在您的裝置與對方的裝置，不會同步到您其他已登入的裝置，開發者與 Telegram 都無法讀取。
+- **秘密對話**：秘密對話的加密金鑰與訊息只存在您的裝置與對方的裝置，不會同步到您其他已登入的裝置，開發者與 Telegram 都無法讀取。在 Android 與 Windows 版（0.25.0 起），秘密對話的通知不顯示訊息內容，也不提供翻譯，避免文字送到外部翻譯服務。
 - **從其他 App 開啟的連結**：您在瀏覽器或其他 App 點選 t.me / tg: 連結並選擇用本應用開啟時，本應用只取得那一條連結，用來開啟對應的對話或功能。
 - **從通訊錄尋找朋友**：只有在您於「聯絡人」分頁點選「從通訊錄尋找」時，本應用才會開啟 HarmonyOS 系統的聯絡人選擇畫面，並只取得您在畫面中勾選的聯絡人姓名與電話號碼。這些資料直接傳送到 Telegram 伺服器，用來找出哪些人有 Telegram 帳號，並把他們加入您的 Telegram 聯絡人，依 Telegram 的隱私權政策處理；不會傳送給開發者。本應用不會在背景讀取、上傳或同步您的通訊錄。第一次使用前會先顯示說明；匯入的聯絡人可在本應用的聯絡人資料頁刪除。
 - **診斷紀錄**：本應用會把連線錯誤寫進系統的本機日誌（密碼、驗證碼、金鑰等欄位會先遮蔽），只留在您的裝置上，不會傳送給任何人。
@@ -131,7 +131,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 - **Device information**: when connecting, TDLib reports the device model and OS version to Telegram so the session appears in your Telegram "Active Sessions" list. This is a required field of the Telegram protocol; the developer does not collect it separately.
 - **Content shared from other apps**: text, photos, videos or files you choose to share to the App from other apps are copied into the App sandbox and sent only to the chats you pick.
 - **Multiple accounts**: you can sign in to up to 5 accounts. Each account's data is stored separately in the sandbox; while the App is open, other accounts are used only to receive new-message notifications. Logging an account out in Settings asks Telegram to terminate that account's session on this device and deletes its data from the sandbox.
-- **Secret chats**: encryption keys and messages of secret chats exist only on your device and the other party's device. They are not synced to your other signed-in devices, and neither the developer nor Telegram can read them.
+- **Secret chats**: encryption keys and messages of secret chats exist only on your device and the other party's device. They are not synced to your other signed-in devices, and neither the developer nor Telegram can read them. In the Android and Windows versions (from 0.25.0), notifications for secret chats do not show message text, and translation is not offered there, so that the text is not sent to an external translation service.
 - **Links opened from other apps**: when you tap a t.me / tg: link in a browser or another app and choose to open it with the App, the App receives only that link and uses it to open the matching chat or feature.
 - **Finding friends from your contacts**: only when you tap "Find from phone contacts" in the Contacts tab, the App opens the HarmonyOS system contact picker and receives only the names and phone numbers of the contacts you select there. They are sent directly to Telegram's servers so Telegram can find which of them have Telegram accounts, and they are added to your Telegram contacts, governed by Telegram's Privacy Policy. They are never sent to the developer. The App never reads, uploads or syncs your address book in the background. An explanation is shown before the first use; imported contacts can be deleted from their profile page in the App.
 - **Diagnostic logs**: the App writes connection errors to the system's on-device log (passwords, codes, keys and similar fields are masked first). These logs stay on your device and are never sent anywhere.
