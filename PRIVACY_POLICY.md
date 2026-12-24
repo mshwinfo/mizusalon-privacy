@@ -1,6 +1,6 @@
 # 謎之茶室 mizusalon 隱私權政策 / Privacy Policy
 
-最後更新 / Last updated：2026-12-23
+最後更新 / Last updated：2026-12-24
 
 開發者 / Developer：mshwinfo（個人開發者）
 
@@ -88,7 +88,7 @@
   - 轉送伺服器與分發器的伺服器**都沒有金鑰、看不到通知內容**；轉送伺服器不使用資料庫、不保存通知，紀錄只有分發器伺服器的主機名稱、回應狀態與資料大小。它們能看到的是傳送的時間、資料大小與連線的 IP 位址。分發器伺服器的資料處理依該服務的隱私權政策。
   - 推播網址裡帶有您的分發器網址，以伺服器金鑰加密，Telegram 與其他人無法從網址讀出。
   - 關掉開關後，App 會取消目前帳號在 Telegram 的登記並通知分發器移除；其他帳號在下次切換過去時取消。
-- **傳送照片與檔案**：使用 Android 系統的照片挑選器與檔案選擇器，只有您選取的項目會交給本應用，不需要也不申請讀取相簿或儲存空間的權限。選取的檔案會先複製到應用程式的暫存目錄（cache）再上傳到 Telegram，系統可隨時清除這些暫存檔。
+- **傳送照片與檔案**：使用 Android 系統的照片挑選器與檔案選擇器，只有您選取的項目會交給本應用，不需要也不申請讀取相簿或儲存空間的權限。選取的檔案會先複製到應用程式的暫存目錄（cache）再上傳到 Telegram，系統可隨時清除這些暫存檔。從其他 App「分享」到本應用時也一樣：只讀取您分享的那幾個檔案與文字，複製到暫存目錄後，傳送給您在「分享到…」選擇的對話；不送出就直接丟棄。
 - **下載與開啟**：收到的照片、影片、檔案下載後存在應用程式私有目錄，影片與 GIF 在 App 內播放。您選擇「用其他程式開啟」時，只把該檔案的暫時讀取權限交給您選的程式（Android FileProvider）。
 - **存到相簿 / 另存到手機**：只有您在選單按下時才會存。Android 10 以上直接寫進手機共用的「Pictures/mizusalon」「Movies/mizusalon」「Music/mizusalon」或「Download/mizusalon」資料夾，不需要也不申請儲存權限；Android 8–9 由系統的存檔畫面讓您選位置。存出去的檔案不再受本應用管理，解除安裝也不會刪除。
 - **本地資料**：存在 Android 的應用程式私有目錄，並關閉 Android 的雲端備份（allowBackup=false），所以不會被備份到 Google 帳號；解除安裝即全部刪除。
@@ -189,7 +189,7 @@ The App also has an Android test build, offered by the developer as an APK on th
   - Neither the relay nor the distributor's server has the key or can read the notifications. The relay uses no database and keeps no notifications; its logs contain only the distributor server's host name, the response status and the data size. What these servers can see is when data is sent, its size and the connecting IP addresses. The distributor's server handles data under that service's own privacy policy.
   - The push address contains your distributor address encrypted with a server key, so neither Telegram nor anyone else can read it from the address.
   - When you turn it off, the App removes the current account's registration with Telegram and tells the distributor to remove it; other accounts are removed the next time you switch to them.
-- **Sending photos and files**: the App uses Android's system photo picker and file picker, so only the items you select are handed to the App; it does not need or request permission to read your gallery or storage. Selected files are first copied to the App's cache folder and then uploaded to Telegram; the system may clear these cached copies at any time.
+- **Sending photos and files**: the App uses Android's system photo picker and file picker, so only the items you select are handed to the App; it does not need or request permission to read your gallery or storage. Selected files are first copied to the App's cache folder and then uploaded to Telegram; the system may clear these cached copies at any time. The same applies when you "Share" to the App from another app: only the files and text you share are read, copied to the cache folder, and sent to the chats you pick in "Share to…"; if you do not send them, they are discarded.
 - **Downloading and opening**: received photos, videos and files are downloaded into app-private storage, and videos and GIFs play inside the App. When you choose to open one in another app, only temporary read access to that file is granted to the app you pick (Android FileProvider).
 - **Save to gallery / Save to phone**: files are saved only when you choose it from the menu. On Android 10 and later they are written to the shared "Pictures/mizusalon", "Movies/mizusalon", "Music/mizusalon" or "Download/mizusalon" folder without requesting any storage permission; on Android 8–9 the system save screen lets you pick the location. Saved copies are no longer managed by the App and are not removed when you uninstall it.
 - **Local data**: stored in Android's app-private storage with Android cloud backup turned off (allowBackup=false), so it is not backed up to your Google account; uninstalling removes all of it.
