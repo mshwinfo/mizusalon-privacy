@@ -127,7 +127,7 @@
       <li><strong>新：</strong>離線通知（UnifiedPush，預設關）：先在手機裝一個 UnifiedPush 分發器（例如 ntfy，F-Droid 或 Google Play 都有），再到「設定 → 通知與音效」打開「離線通知（UnifiedPush）」，App 被關掉也收得到新訊息通知（多帳號時其他帳號也有）。通知經開發者的轉送伺服器與分發器的伺服器轉送，全程加密，只在你的手機上解開</li>
     </ul>
     <p>沒有開「離線通知」時，App 被關掉後收不到通知（華為 / EMUI 等手機的省電管理可能會把 App 關掉，需要在手機管家允許背景執行）。用 Google 推播（FCM）的離線通知還在做。</p>
-    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/android-apk/mizusalon-android-0.19.0.apk">⬇ 下載 mizusalon-android-0.19.0.apk</a>
+    <a class="btn" href="https://raw.githubusercontent.com/mshwinfo/mizusalon-privacy/android-apk/mizusalon-android-0.19.0.apk">⬇ 下載 mizusalon-android-0.19.0.apk</a>
     <div class="meta">約 76 MB ・ 2026-12-23 ・ SHA-256 <code>b0da0a65d13ed44b25d89ef65b39624ffb6dd86d9e1e652d9b73cd6975dec8b7</code></div>
     <p class="meta"><strong>安裝：</strong>在手機上打開下載的 APK，系統問是否允許安裝未知來源的應用時選允許。0.19.0 可以直接覆蓋 0.16.0 ～ 0.18.0（沒有新增權限）。<strong>0.16.0 換了測試簽章，還在用 0.15.0 以前版本的話要先解除安裝舊版再安裝</strong>（要重新登入，訊息都在 Telegram 雲端；秘密對話會消失）。</p>
     <p class="meta warn"><strong>注意：</strong>測試版使用測試簽章，之後的正式版可能無法直接覆蓋更新，需要先解除安裝舊版再安裝（重新登入即可，訊息都在 Telegram 雲端）。
@@ -147,7 +147,7 @@
     <h2>Windows 測試版 0.19.0</h2>
     <p><strong>適用：Windows 10 / 11 64 位元（x64）</strong>。免安裝：解壓縮後執行 <code>mizusalon.exe</code>，已內附所需的 Java 執行環境，不用另外安裝。</p>
     <p>功能與 Android 測試版 0.19.0 相同（通話、分享螢幕與離線通知除外；登入、對話列表、文字聊天、照片 / 影片 / 檔案 / 語音 / 貼圖、傳送檔案、動態與影片貼圖、按住照片預覽、「另存新檔…」）；視窗夠寬時左邊列表、右邊對話，按 Esc 返回。影片、GIF 與語音用 Windows 預設的程式開啟。開著 App 時新訊息會跳 Windows 通知，視窗標題與工作列顯示未讀數，右下角系統匣有圖示可叫回視窗；關掉 App 就不會收到通知。點對話標題開資料頁與成員列表；聊天列表右下的鉛筆按鈕可看聯絡人、建立群組 / 頻道。資料頁右上的鉛筆可編輯群組 / 頻道、成員權限、管理員權限、邀請連結；設定首頁可編輯個人資料。搜尋對話與訊息（聊天列表、對話右上的放大鏡）、全部釘選訊息、資料頁的共享媒體。論壇主題（點有主題的群組先到主題列表）、下載清單。設定（聊天列表右上選單）：外觀（含深色模式）、隱私與安全、通知、數據與儲存、網路用量。多帳號（最多 5 個）、本機密碼鎖（縮小或收到系統匣後要輸入）、代理（SOCKS5 / HTTP / MTProto）、對話資料夾編輯。投票 / 測驗、骰子動畫、位置與地點（地圖縮圖，點了用瀏覽器開 OpenStreetMap；電腦版不能傳送位置）、聯絡人卡、待辦清單，輸入列的迴紋針可建立投票、待辦清單、傳聯絡人、擲骰子。機器人按鈕與自訂鍵盤、輸入框左邊的「≡ 選單」（機器人指令）、訊息翻譯（在訊息上按住滑鼠 →「翻譯」；設定 → 翻譯服務）；機器人小程式（Mini App）用預設瀏覽器開啟，主按鈕與回傳資料給機器人等功能在電腦版無法使用。限時動態（聊天列表上方；播放、回覆、❤、發布照片或 60 秒內影片、封存、資料頁的限時動態），影片限時動態用預設播放程式開。0.15.1 起可以釘選到工作列（開著 App 時在工作列圖示按右鍵 →「釘選到工作列」）。0.15.2 起 <code>mizusalon.exe</code> 每一版都相同，更新時解壓縮覆蓋到同一個資料夾，防毒軟體的「信任」通常不必重設。電腦版還不能語音 / 視訊通話；有人打來時會顯示來電畫面，請改用手機接聽，也可以在電腦上按「拒接」。電腦版也還不能加入多人通話與語音聊天室：群組上方會顯示「語音聊天室進行中」，按「加入」會提示這個版本不支援。0.19.0 沒有新功能，只是版本跟著 Android 版。0.18.0 起管理員可在「編輯群組 / 頻道 → 語音聊天室」排定語音聊天室、設定預設發言身分、查看與複製 RTMP 串流網址與金鑰。</p>
-    <a class="btn" href="https://github.com/mshwinfo/mizusalon-privacy/raw/windows-zip/mizusalon-windows-x64-0.19.0.zip">⬇ 下載 mizusalon-windows-x64-0.19.0.zip</a>
+    <a class="btn" href="https://raw.githubusercontent.com/mshwinfo/mizusalon-privacy/windows-zip/mizusalon-windows-x64-0.19.0.zip">⬇ 下載 mizusalon-windows-x64-0.19.0.zip</a>
     <div class="meta">約 79 MB ・ 2026-12-23 ・ SHA-256 <code>820e17026e50db069a3a3ca6258b4d5d4396274c172b1d339366eecfc946ae0f</code></div>
     <p class="meta"><strong>使用：</strong>整個資料夾解壓縮到任意位置（例如桌面或 D:\）後執行 <code>mizusalon.exe</code>。程式沒有數位簽章，第一次執行時 Windows SmartScreen 可能顯示「Windows 已保護您的電腦」，按「其他資訊」→「仍要執行」。
       0.3.0 的打包把附帶 Java 的 <code>javaw.exe</code> 數位簽章弄壞了，可能被防毒軟體（例如 PC-cillin）封鎖，請改用 0.3.1 以後的版本；若防毒仍攔截，可把 mizusalon 資料夾加入例外。
