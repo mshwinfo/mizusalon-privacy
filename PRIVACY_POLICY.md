@@ -17,7 +17,7 @@
 ### 2. 我們收集什麼
 **開發者不收集、不接收、不保存任何使用者資料。** 本應用沒有任何開發者自有的伺服器。
 
-- **帳號與訊息**：您的手機號碼、驗證碼、密碼、聯絡人、對話與訊息內容，只在您的裝置與 Telegram 伺服器之間傳輸，依 Telegram 的隱私權政策（https://telegram.org/privacy）處理。開發者無法存取。
+- **帳號與訊息**：您的手機號碼、驗證碼、密碼、您設定的登入信箱與復原信箱、聯絡人、對話與訊息內容，只在您的裝置與 Telegram 伺服器之間傳輸，依 Telegram 的隱私權政策（https://telegram.org/privacy）處理。開發者無法存取。
 - **本地資料**：登入狀態、訊息快取、對話列表與下載的媒體檔案儲存在本應用的裝置沙箱目錄，受系統保護，解除安裝即全部刪除。
 - **保留對方刪除的訊息**（設定 → 謎之茶室功能 → 聊天進階，預設關閉）：打開後，對方刪除的訊息會把原始內容另存在本應用的裝置沙箱（每個對話最多 300 則），重新進對話仍看得到並標示「對方已刪除（本機保留）」。只存在您這台裝置、不會上傳；您可長按該訊息刪除，清空歷史記錄、刪除對話、登出或解除安裝時一併刪除。Android 與 Windows 版從 0.27.0 起也有（設定 → 聊天設定，同樣預設關閉），秘密對話、閱後即焚與自動刪除的訊息不保留；Windows 版存在程式旁的 data 資料夾。
 - **通話紀錄檔**：通話時，通話元件會在本應用沙箱寫入一份連線除錯紀錄（只含連線狀態與網路資訊，不含聲音或影像內容），每通覆寫、不會自動傳送給任何人，解除安裝即刪除。
@@ -42,7 +42,7 @@
 |---|---|
 | 網路（INTERNET） | 與 Telegram 伺服器連線收發訊息 |
 | 網路狀態（GET_NETWORK_INFO） | 顯示連線中 / 離線狀態 |
-| 背景執行（KEEP_BACKGROUND_RUNNING） | 只在通話進行中，或您正在播放語音訊息 / 音樂時使用：切到其他 App 或鎖定螢幕後不會中斷。通話期間麥克風會繼續收音，鏡頭則會自動關閉；通話結束、暫停或停止播放後立即停止背景執行 |
+| 背景執行（KEEP_BACKGROUND_RUNNING） | 只在通話進行中，或您正在播放語音訊息 / 音樂、以子母畫面小窗播放影片時使用：切到其他 App 或鎖定螢幕後不會中斷。通話期間麥克風會繼續收音，鏡頭則會自動關閉；通話結束、暫停或停止播放後立即停止背景執行 |
 | 通知 | 新訊息以系統通知提醒並顯示未讀角標；首次使用時由系統詢問，可隨時在系統設定關閉 |
 | 麥克風（MICROPHONE） | 只在兩種情況使用：（1）您按下麥克風按鈕錄製語音訊息，錄音存在本應用沙箱，只傳送給您選擇的對話；（2）語音通話、多人通話或群組語音聊天室進行中：1 對 1 與多人通話的聲音經端對端加密後傳給通話對象（經由 Telegram 的中繼伺服器或點對點連線）；群組語音聊天室的聲音經 Telegram 伺服器轉送給聊天室的參與者。本應用不錄製也不保存通話內容。第一次使用時由系統詢問，可隨時在系統設定關閉 |
 | 相機（CAMERA） | 只在兩種情況使用：（1）視訊通話、多人通話或群組語音聊天室中您開啟鏡頭時，畫面傳給通話對象或聊天室的參與者（傳輸方式同麥克風），本應用不錄影也不保存；（2）您錄製「圓形影片」訊息時，錄好的影片存在本應用沙箱，只傳送給您選擇的對話。第一次使用時由系統詢問，可隨時在系統設定關閉 |
@@ -127,7 +127,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 ### 2. What we collect
 **The developer does not collect, receive or store any user data.** The App has no developer-operated servers.
 
-- **Account and messages**: your phone number, verification codes, password, contacts, chats and message contents travel only between your device and Telegram's servers and are governed by Telegram's Privacy Policy (https://telegram.org/privacy). The developer has no access to them.
+- **Account and messages**: your phone number, verification codes, password, the login and recovery email addresses you set, contacts, chats and message contents travel only between your device and Telegram's servers and are governed by Telegram's Privacy Policy (https://telegram.org/privacy). The developer has no access to them.
 - **Local data**: sign-in state, message cache, chat list and downloaded media are stored in the App's protected sandbox on your device and are deleted when the App is uninstalled.
 - **Keep messages deleted by others** (Settings → mizusalon features → Advanced chat, off by default): when on, a message someone else deletes is saved with its original content in the App's sandbox on your device (up to 300 per chat), so it stays visible, marked "Deleted by sender (kept on this device)", after you reopen the chat. It stays on your device only and is never uploaded; you can delete it with a long press, and it is removed when you clear the chat history, delete the chat, sign out or uninstall the App. The Android and Windows versions also have this from 0.27.0 (Settings → Chat Settings, likewise off by default); secret chats, self-destructing and auto-deleted messages are never kept, and the Windows version stores them in the "data" folder next to the program.
 - **Call log file**: during a call, the calling component writes a connection debug log to the App sandbox (connection state and network information only, no audio or video). It is overwritten on each call, never sent anywhere automatically, and deleted when the App is uninstalled.
@@ -152,7 +152,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 |---|---|
 | Internet (INTERNET) | Connect to Telegram servers |
 | Network state (GET_NETWORK_INFO) | Show connecting / offline status |
-| Background running (KEEP_BACKGROUND_RUNNING) | Used only while a call is in progress or while you are playing a voice message or music, so it continues when you switch apps or lock the screen. During a call the microphone stays on and the camera is turned off automatically. Background running stops as soon as the call ends or playback is paused or stopped |
+| Background running (KEEP_BACKGROUND_RUNNING) | Used only while a call is in progress or while you are playing a voice message, music or a video in a picture-in-picture window, so it continues when you switch apps or lock the screen. During a call the microphone stays on and the camera is turned off automatically. Background running stops as soon as the call ends or playback is paused or stopped |
 | Notifications | Deliver new-message notifications and an unread badge; requested by the system on first use and can be turned off in system settings at any time |
 | Microphone (MICROPHONE) | Used only in two cases: (1) while you record a voice message after tapping the microphone button — the recording stays in the App sandbox and is sent only to the chat you choose; (2) during a voice call, group call or group voice chat — audio of one-to-one and group calls is end-to-end encrypted and sent to the other participants (through Telegram relay servers or a peer-to-peer connection); audio of a group voice chat is relayed by Telegram's servers to its participants. The App does not record or store call audio. Requested by the system on first use and can be turned off in system settings at any time |
 | Camera (CAMERA) | Used only in two cases: (1) during a video call, group call or group voice chat while your camera is on — video is sent to the other participants in the same way as audio, and the App does not record or store it; (2) while you record a round video message — the recording stays in the App sandbox and is sent only to the chat you choose. Requested by the system on first use and can be turned off in system settings at any time |
