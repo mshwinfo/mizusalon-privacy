@@ -42,7 +42,7 @@
 |---|---|
 | 網路（INTERNET） | 與 Telegram 伺服器連線收發訊息 |
 | 網路狀態（GET_NETWORK_INFO） | 顯示連線中 / 離線狀態 |
-| 背景執行（KEEP_BACKGROUND_RUNNING） | 只在通話進行中，或您正在播放語音訊息 / 音樂、以子母畫面小窗播放影片時使用：切到其他 App 或鎖定螢幕後不會中斷。通話期間麥克風會繼續收音，鏡頭則會自動關閉；通話結束、暫停或停止播放後立即停止背景執行 |
+| 背景執行（KEEP_BACKGROUND_RUNNING） | 只在通話進行中，或您正在播放語音訊息 / 音樂、觀看直播、以子母畫面小窗播放影片時使用：切到其他 App 或鎖定螢幕後不會中斷。通話期間麥克風會繼續收音，鏡頭則會自動關閉；通話結束、暫停或停止播放後立即停止背景執行 |
 | 通知 | 新訊息以系統通知提醒並顯示未讀角標；首次使用時由系統詢問，可隨時在系統設定關閉 |
 | 麥克風（MICROPHONE） | 只在兩種情況使用：（1）您按下麥克風按鈕錄製語音訊息，錄音存在本應用沙箱，只傳送給您選擇的對話；（2）語音通話、多人通話或群組語音聊天室進行中：1 對 1 與多人通話的聲音經端對端加密後傳給通話對象（經由 Telegram 的中繼伺服器或點對點連線）；群組語音聊天室的聲音經 Telegram 伺服器轉送給聊天室的參與者。本應用不錄製也不保存通話內容。第一次使用時由系統詢問，可隨時在系統設定關閉 |
 | 相機（CAMERA） | 只在兩種情況使用：（1）視訊通話、多人通話或群組語音聊天室中您開啟鏡頭時，畫面傳給通話對象或聊天室的參與者（傳輸方式同麥克風），本應用不錄影也不保存；（2）您錄製「圓形影片」訊息時，錄好的影片存在本應用沙箱，只傳送給您選擇的對話。第一次使用時由系統詢問，可隨時在系統設定關閉 |
@@ -153,7 +153,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 |---|---|
 | Internet (INTERNET) | Connect to Telegram servers |
 | Network state (GET_NETWORK_INFO) | Show connecting / offline status |
-| Background running (KEEP_BACKGROUND_RUNNING) | Used only while a call is in progress or while you are playing a voice message, music or a video in a picture-in-picture window, so it continues when you switch apps or lock the screen. During a call the microphone stays on and the camera is turned off automatically. Background running stops as soon as the call ends or playback is paused or stopped |
+| Background running (KEEP_BACKGROUND_RUNNING) | Used only while a call is in progress or while you are playing a voice message, music, a live stream or a video in a picture-in-picture window, so it continues when you switch apps or lock the screen. During a call the microphone stays on and the camera is turned off automatically. Background running stops as soon as the call ends or playback is paused or stopped |
 | Notifications | Deliver new-message notifications and an unread badge; requested by the system on first use and can be turned off in system settings at any time |
 | Microphone (MICROPHONE) | Used only in two cases: (1) while you record a voice message after tapping the microphone button — the recording stays in the App sandbox and is sent only to the chat you choose; (2) during a voice call, group call or group voice chat — audio of one-to-one and group calls is end-to-end encrypted and sent to the other participants (through Telegram relay servers or a peer-to-peer connection); audio of a group voice chat is relayed by Telegram's servers to its participants. The App does not record or store call audio. Requested by the system on first use and can be turned off in system settings at any time |
 | Camera (CAMERA) | Used only in two cases: (1) during a video call, group call or group voice chat while your camera is on — video is sent to the other participants in the same way as audio, and the App does not record or store it; (2) while you record a round video message — the recording stays in the App sandbox and is sent only to the chat you choose. Requested by the system on first use and can be turned off in system settings at any time |
