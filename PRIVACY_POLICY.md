@@ -1,6 +1,6 @@
 # 謎之茶室 mizusalon 隱私權政策 / Privacy Policy
 
-最後更新 / Last updated：2026-12-27
+最後更新 / Last updated：2026-12-28
 
 開發者 / Developer：mshwinfo（個人開發者）
 
@@ -46,6 +46,7 @@
 | 通知 | 新訊息以系統通知提醒並顯示未讀角標；首次使用時由系統詢問，可隨時在系統設定關閉 |
 | 麥克風（MICROPHONE） | 只在兩種情況使用：（1）您按下麥克風按鈕錄製語音訊息，錄音存在本應用沙箱，只傳送給您選擇的對話；（2）語音通話、多人通話或群組語音聊天室進行中：1 對 1 與多人通話的聲音經端對端加密後傳給通話對象（經由 Telegram 的中繼伺服器或點對點連線）；群組語音聊天室的聲音經 Telegram 伺服器轉送給聊天室的參與者。本應用不錄製也不保存通話內容。第一次使用時由系統詢問，可隨時在系統設定關閉 |
 | 相機（CAMERA） | 只在兩種情況使用：（1）視訊通話、多人通話或群組語音聊天室中您開啟鏡頭時，畫面傳給通話對象或聊天室的參與者（傳輸方式同麥克風），本應用不錄影也不保存；（2）您錄製「圓形影片」訊息時，錄好的影片存在本應用沙箱，只傳送給您選擇的對話。第一次使用時由系統詢問，可隨時在系統設定關閉 |
+| 分享螢幕（不是系統權限，每次都由系統詢問） | 只有在多人通話或群組語音聊天室中您按「分享螢幕」，並在系統的錄屏確認視窗按允許後，才擷取您的螢幕畫面並傳給參與者（傳輸方式同鏡頭畫面）。畫面上的內容（包含切到其他 App 時）參與者都看得到，可在系統視窗選擇隱藏通知等敏感內容。只傳送畫面、不傳送聲音，本應用不錄影也不保存；分享期間系統會一直顯示錄屏提示，您可以隨時從通話畫面或系統停止，離開通話也會停止 |
 | 位置（APPROXIMATELY_LOCATION、LOCATION） | 只在您於對話中選擇「傳送位置」或機器人要求您分享位置、且您確認後，取得一次目前位置並傳送到該對話；若您選擇「分享即時位置」，在您設定的期間內、本應用開著時每 30 秒更新一次位置給該對話，可隨時按「停止」。本應用不在背景定位、不保存位置紀錄。第一次使用時由系統詢問，可只允許概略位置，也可隨時在系統設定關閉 |
 
 本應用不申請通訊錄或儲存讀取權限。「從通訊錄尋找」使用系統的聯絡人選擇畫面（Contacts Kit），本應用只取得您當下勾選的聯絡人。一般拍照與錄影透過系統相機（Camera Picker）進行，本應用只取得您拍下並確認的那一張照片或那一段影片；選取相簿照片透過系統圖片選擇器進行，只取得您當下選定的項目。
@@ -156,6 +157,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 | Notifications | Deliver new-message notifications and an unread badge; requested by the system on first use and can be turned off in system settings at any time |
 | Microphone (MICROPHONE) | Used only in two cases: (1) while you record a voice message after tapping the microphone button — the recording stays in the App sandbox and is sent only to the chat you choose; (2) during a voice call, group call or group voice chat — audio of one-to-one and group calls is end-to-end encrypted and sent to the other participants (through Telegram relay servers or a peer-to-peer connection); audio of a group voice chat is relayed by Telegram's servers to its participants. The App does not record or store call audio. Requested by the system on first use and can be turned off in system settings at any time |
 | Camera (CAMERA) | Used only in two cases: (1) during a video call, group call or group voice chat while your camera is on — video is sent to the other participants in the same way as audio, and the App does not record or store it; (2) while you record a round video message — the recording stays in the App sandbox and is sent only to the chat you choose. Requested by the system on first use and can be turned off in system settings at any time |
+| Screen sharing (not a permission; the system asks every time) | Only when you tap "Share screen" in a group call or group voice chat and allow it in the system's screen capture dialog, your screen is captured and sent to the participants (in the same way as camera video). Participants see whatever is on the screen, including other apps you switch to; in the system dialog you can choose to hide sensitive content such as notifications. Only the picture is sent, not sound, and the App does not record or store it. The system shows a screen capture indicator the whole time, and you can stop at any moment from the call screen or the system; leaving the call also stops it |
 | Location (APPROXIMATELY_LOCATION, LOCATION) | Used only when you choose "Send location" in a chat, or a bot asks you to share your location, and you confirm: the App gets your current position once and sends it to that chat. If you choose "Share live location", the App updates your position in that chat every 30 seconds while it is open, for the period you chose; you can tap "Stop" at any time. No background location and no location history. Requested by the system on first use; you may allow approximate location only, and can turn it off in system settings at any time |
 
 The App does not request contacts or storage read permissions. "Find from phone contacts" uses the system contact picker (Contacts Kit), and the App only receives the contacts you select at that moment. Taking regular photos and videos uses the system camera (Camera Picker), and the App only receives the photo or video you take and confirm. Choosing from your gallery uses the system picker and exposes only the items you select.
