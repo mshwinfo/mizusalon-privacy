@@ -1,6 +1,6 @@
 # 謎之茶室 mizusalon 隱私權政策 / Privacy Policy
 
-最後更新 / Last updated：2026-12-28
+最後更新 / Last updated：2026-12-29
 
 開發者 / Developer：mshwinfo（個人開發者）
 
@@ -35,6 +35,7 @@
 - **AppGallery 更新檢查**：本應用會透過華為 AppGallery 的更新服務查詢是否有新版本（啟動後一天最多一次，可在設定中關閉），由華為依其隱私政策處理。
 - **機器人小程式（Mini App）與付款頁**：只有在您點選機器人的按鈕、選單、小程式連結或選單入口（例如錢包等由 Telegram 提供的入口）時，本應用才會在內建瀏覽器開啟該機器人的網頁；第一次開啟某個小程式連結前會先請您確認。開啟時 Telegram 會把您的帳號識別碼、名稱、用戶名與語言等基本資料提供給該小程式；您在網頁中輸入或傳送的資料由該機器人 / 網站經營者依其政策處理，與開發者及 Telegram 無關。付款資料（如卡號）只輸入在付款服務商的網頁，本應用不保存。
 - **系統掃碼（Scan Kit）**：掃描 QR Code 使用 HarmonyOS 系統掃碼畫面，本應用只取得掃描結果的文字；用於登入桌面 / 網頁版時，會在您確認後交由 Telegram 處理。
+- **Telegram 贊助訊息**：頻道、機器人對話與搜尋結果裡，可能會出現標示「贊助」「推薦」或「廣告」的內容（鴻蒙版 2.1.0、Android 與 Windows 版 0.52.0 起）。這是 Telegram 官方的廣告，由 Telegram 決定要不要顯示、顯示哪一則，也是 Telegram 要求所有第三方客戶端都要支援的功能；開發者不提供、不挑選這些廣告，也沒有收入。您看到、點選或檢舉其中一則時，本應用會依 Telegram 的規定把這件事告訴 Telegram（不會告訴開發者或廣告商），依 Telegram 的隱私權政策處理；廣告連到外部網站時，會先顯示網址並請您確認才開啟，開啟後適用該網站的政策。
 - 本應用**不含**廣告 SDK、分析 SDK 或任何追蹤元件。
 
 ### 4. 權限用途
@@ -148,6 +149,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 - **AppGallery update check**: the App asks Huawei AppGallery's update service whether a newer version exists (at most once a day after launch; can be turned off in Settings). Huawei processes this under its own privacy policy.
 - **Bot Mini Apps and payment pages**: only when you tap a bot's button, menu, Mini App link or a menu entry provided by Telegram (such as a wallet), the App opens that bot's web page in an in-app browser. You are asked to confirm before a Mini App link is opened for the first time. When it opens, Telegram provides that Mini App with basic account data such as your account identifier, name, username and language. Anything you enter or send there is handled by that bot or website operator under its own policy, not by the developer or Telegram. Payment details (such as card numbers) are entered only on the payment provider's page and are not stored by the App.
 - **System QR scanner (Scan Kit)**: QR scanning uses the HarmonyOS system scanner, and the App only receives the decoded text. When used to sign in to Telegram Desktop or Web, it is passed to Telegram only after you confirm.
+- **Telegram sponsored messages**: channels, bot chats and search results may show items marked "Sponsored", "Recommended" or "Ad" (since version 2.1.0 on HarmonyOS and 0.52.0 on Android and Windows). They are Telegram's own ads: Telegram decides whether to show one and which one, and requires every third-party client to support them. The developer does not supply or choose them and earns nothing from them. When you see, tap or report one, the App tells Telegram so, as Telegram requires (it does not tell the developer or the advertiser), and Telegram handles this under its Privacy Policy. If an ad leads to an external website, the App shows the address and asks you to confirm before opening it; that site's own policy then applies.
 - The App contains **no** advertising SDK, analytics SDK or tracking component.
 
 ### 4. Permissions
