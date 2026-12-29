@@ -67,11 +67,12 @@ mizusalon connects to Telegram through Telegram's official open-source TDLib lib
 
 ## 聯絡 / Contact
 
-- 官網 / Website：https://mshw.info
+- 官網 / Website：https://mizusoft.mshw.info/
+- Telegram 群組 / Telegram group（謎之軟件工作室）：https://t.me/+LGXlbVqNJHRjZjY1
 - 信箱 / Email：mizuhara@mshw.info
 
-問題回報與建議歡迎在本倉庫開 Issue。
-Bug reports and suggestions are welcome in this repository's Issues.
+問題回報與建議歡迎到 Telegram 群組，或在本倉庫開 Issue。
+Bug reports and suggestions are welcome in the Telegram group or in this repository's Issues.
 
 ## 開源元件 / Open-source components
 
