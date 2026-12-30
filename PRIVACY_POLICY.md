@@ -41,7 +41,7 @@
 ### 3. 第三方服務
 - **Telegram**：訊息服務提供者。
 - **翻譯服務**：只有在您點選某則訊息的「翻譯」，或您自行在設定中開啟「自動翻譯」時，訊息文字才會送到您選擇的翻譯提供者（預設為「免費自動」：先用 Telegram 官方翻譯，失敗時改用 Google 翻譯；可改為只用其中一個）。自動翻譯預設關閉，只翻譯您正開著的對話中新收到的訊息。
-- **Telegram 的 AI 文字功能**：只有在您使用「AI 改寫」、「訊息摘要」或在文章裡「用 AI 寫」時，該段文字（或該則訊息）才會送到 Telegram 的伺服器處理，結果由 Telegram 傳回；開發者不會收到。秘密對話不提供這些功能。
+- **Telegram 的 AI 文字功能**（目前只有 Android / Windows 版提供）：只有在您使用「AI 改寫」、「訊息摘要」或在文章裡「用 AI 寫」時，該段文字（或該則訊息）才會送到 Telegram 的伺服器處理，結果由 Telegram 傳回；開發者不會收到。秘密對話不提供這些功能。
 - **AppGallery 更新檢查**：本應用會透過華為 AppGallery 的更新服務查詢是否有新版本（啟動後一天最多一次，可在設定中關閉），由華為依其隱私政策處理。
 - **機器人小程式（Mini App）與付款頁**：只有在您點選機器人的按鈕、選單、小程式連結或選單入口（例如錢包等由 Telegram 提供的入口）時，本應用才會在內建瀏覽器開啟該機器人的網頁；第一次開啟某個小程式連結前會先請您確認。開啟時 Telegram 會把您的帳號識別碼、名稱、用戶名與語言等基本資料提供給該小程式；您在網頁中輸入或傳送的資料由該機器人 / 網站經營者依其政策處理，與開發者及 Telegram 無關。付款資料（如卡號）只輸入在付款服務商的網頁，本應用不保存。
 - **系統掃碼（Scan Kit）**：掃描 QR Code 使用 HarmonyOS 系統掃碼畫面，本應用只取得掃描結果的文字；用於登入桌面 / 網頁版時，會在您確認後交由 Telegram 處理。
@@ -164,7 +164,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 ### 3. Third-party services
 - **Telegram**: the messaging service provider.
 - **Translation**: message text is sent to the translation provider you selected (by default "Free auto": Telegram's own translation first, falling back to Google Translate; you can pick just one of them instead) only when you tap "Translate" on a message, or when you turn on "Auto-translate" in Settings yourself. Auto-translate is off by default and only covers new incoming messages in the chat you have open.
-- **Telegram's AI text features**: only when you use "Rewrite with AI", "Summary" or "Write with AI" in an article is that text (or that message) sent to Telegram's servers for processing, and Telegram returns the result; the developer does not receive it. These features are not offered in secret chats.
+- **Telegram's AI text features** (currently only in the Android and Windows versions): only when you use "Rewrite with AI", "Summary" or "Write with AI" in an article is that text (or that message) sent to Telegram's servers for processing, and Telegram returns the result; the developer does not receive it. These features are not offered in secret chats.
 - **AppGallery update check**: the App asks Huawei AppGallery's update service whether a newer version exists (at most once a day after launch; can be turned off in Settings). Huawei processes this under its own privacy policy.
 - **Bot Mini Apps and payment pages**: only when you tap a bot's button, menu, Mini App link or a menu entry provided by Telegram (such as a wallet), the App opens that bot's web page in an in-app browser. You are asked to confirm before a Mini App link is opened for the first time. When it opens, Telegram provides that Mini App with basic account data such as your account identifier, name, username and language. Anything you enter or send there is handled by that bot or website operator under its own policy, not by the developer or Telegram. Payment details (such as card numbers) are entered only on the payment provider's page and are not stored by the App.
 - **System QR scanner (Scan Kit)**: QR scanning uses the HarmonyOS system scanner, and the App only receives the decoded text. When used to sign in to Telegram Desktop or Web, it is passed to Telegram only after you confirm.
