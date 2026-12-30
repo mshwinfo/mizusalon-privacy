@@ -25,8 +25,8 @@ https://mshwinfo.github.io/mizusalon-privacy/downloads/
 - **通話**：1 對 1 語音 / 視訊通話、多人通話、群組語音聊天室。
 - **秘密對話**：端對端加密，只存在雙方裝置。
 - **機器人與小程式**、**限時動態**、**群組管理**、**訊息翻譯**、中英文之間自動加空格。
-- **隱私**：聊天內容只在您的裝置與 Telegram 伺服器之間傳輸，開發者不收集任何個人資料；本應用自己不放廣告、不含追蹤元件（頻道裡可能有 Telegram 官方的贊助訊息）。詳見[隱私權政策](PRIVACY_POLICY.md)。
-- **目前限制**：App 在背景或關閉時不會即時通知新訊息。
+- **隱私**：聊天內容只在您的裝置與 Telegram 伺服器之間傳輸（自己打開離線通知時，通知會短暫經過轉送伺服器，不保存），開發者不收集任何個人資料；本應用自己不放廣告、不含追蹤元件（頻道裡可能有 Telegram 官方的贊助訊息）。詳見[隱私權政策](PRIVACY_POLICY.md)。
+- **離線通知**：2.0.0 起可以在「設定 → 通知」打開（預設關閉），App 關閉時好友與群組的新訊息會提醒「你有新訊息」。
 
 ## Overview
 
@@ -38,8 +38,8 @@ mizusalon connects to Telegram through Telegram's official open-source TDLib lib
 - **Calls**: one-to-one voice and video calls, group calls, group voice chats.
 - **Secret chats**: end-to-end encrypted, stored only on the two devices.
 - **Bots and Mini Apps**, **stories**, **group management**, **message translation**, automatic spacing between CJK and Latin text.
-- **Privacy**: your chats travel only between your device and Telegram's servers; the developer collects no personal data; the app adds no ads of its own and no trackers (channels may show Telegram's official sponsored messages). See the [Privacy Policy](PRIVACY_POLICY.md).
-- **Current limitation**: new messages are not notified in real time while the app is in the background or closed.
+- **Privacy**: your chats travel only between your device and Telegram's servers (if you turn on offline notifications, they pass briefly through a relay that keeps nothing); the developer collects no personal data; the app adds no ads of its own and no trackers (channels may show Telegram's official sponsored messages). See the [Privacy Policy](PRIVACY_POLICY.md).
+- **Offline notifications**: from 2.0.0 you can turn them on in Settings → Notifications (off by default); new messages from friends and groups then show a "You have new messages" alert while the app is closed.
 
 ## 版本紀錄 / Release notes
 
