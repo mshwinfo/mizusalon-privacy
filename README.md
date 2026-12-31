@@ -11,9 +11,9 @@ A native third-party Telegram client for HarmonyOS NEXT.
 **鴻蒙版**：[華為應用市場（AppGallery）](https://appgallery.huawei.com/app/detail?id=net.mshwinfo.mizusalon&channelId=SHARE&source=appshare)，或在應用市場搜尋「謎之茶室」或「mizusalon」。
 **HarmonyOS**: [HUAWEI AppGallery](https://appgallery.huawei.com/app/detail?id=net.mshwinfo.mizusalon&channelId=SHARE&source=appshare), or search for "mizusalon" there.
 
-**Android / Windows 測試版**（Android 8.0 以上、Windows 10 / 11 x64；目前有登入、對話列表、文字聊天與照片 / 影片 / 檔案 / 語音 / 貼圖）：
+**Android / Windows 測試版**（Android 8.0 以上、Windows 10 / 11 x64；功能與鴻蒙版大致相同，差異見下載頁）：
 https://mshwinfo.github.io/mizusalon-privacy/downloads/
-**Android / Windows test builds** (Android 8.0+, Windows 10 / 11 x64; sign-in, chat list, text chats and photos / videos / files / voice / stickers): see the download page above.
+**Android / Windows test builds** (Android 8.0+, Windows 10 / 11 x64; mostly the same features as the HarmonyOS app, differences are listed on the page): see the download page above.
 
 ## 簡介
 
@@ -32,7 +32,7 @@ https://mshwinfo.github.io/mizusalon-privacy/downloads/
 
 mizusalon connects to Telegram through Telegram's official open-source TDLib library and public API, with a native ArkUI interface rather than a web wrapper.
 
-- **Native experience**: system gestures and dark mode; Traditional Chinese and English UI.
+- **Native experience**: system gestures and dark mode; UI in Traditional Chinese, Simplified Chinese, English, Japanese, Korean, Vietnamese, Russian and Spanish.
 - **Sign-in and accounts**: phone number, two-step verification, QR sign-in; up to 5 accounts; local passcode lock.
 - **Chats and messages**: folders, groups, channels, forum topics, comments; photos, videos, voice, files, stickers, polls, locations; reply, forward, edit, reactions, scheduled and silent sending.
 - **Calls**: one-to-one voice and video calls, group calls, group voice chats.
