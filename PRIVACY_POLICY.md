@@ -1,6 +1,6 @@
 # 謎之茶室 mizusalon 隱私權政策 / Privacy Policy
 
-最後更新 / Last updated：2026-12-30
+最後更新 / Last updated：2026-12-31
 
 [简体中文](PRIVACY_POLICY_zh-Hans.md)
 
@@ -33,8 +33,9 @@
 - **閃退記錄（HarmonyOS 版 2.0.0 起）**：App 閃退或沒有回應時，系統會在下次打開時把原因交給本應用，本應用顯示給您看並保留最近一次。內容只有錯誤原因、程式位置、App 與系統版本、機型，只存在您的裝置；只有您自己按「複製」再傳給開發者時，開發者才會看到。
 - **離線通知（HarmonyOS 版 2.0.0 起，預設關閉）**：只有您在「設定 → 通知」打開才會使用。
   - 打開後，App 把通知的解密金鑰、這支手機的華為推播代碼，以及由「互為聯絡人」的使用者編號算出的比對碼（不是名單本身）加密後放進推播網址，登記給 Telegram。只有開發者的轉送伺服器能解開這個網址。
-  - App 關閉時，Telegram 把加密的通知（內含對話名稱、寄件者與訊息預覽）送到轉送伺服器。伺服器在記憶體中短暫解密，只用來判斷是不是好友或群組的聊天訊息，判斷完立即丟棄，不儲存，也不用於其他用途。
-  - 符合的才經華為推播送出一則「你有新訊息」，不含對話名稱、寄件者或訊息內容。
+  - App 關閉時，Telegram 把加密的通知（內含對話名稱、寄件者與訊息預覽）送到轉送伺服器。伺服器在記憶體中短暫解密，只用來判斷是不是好友或群組的聊天訊息（您另外打開「顯示完整內容」時，也用來寫出通知文字，見下方），用完立即丟棄，不儲存，也不用於其他用途。
+  - 符合的才經華為推播送出一則「你有新訊息」，預設不含對話名稱、寄件者或訊息內容。
+  - **顯示完整內容（2.1.0 起，預設關閉）**：只有您在離線通知底下另外打開，並在說明視窗按「打開」後才會使用。打開後，符合的通知會把對話名稱、寄件者與訊息預覽以可讀的文字，經轉送伺服器與華為推播送到您的手機顯示；轉送伺服器一樣不儲存、不記錄內容，華為依其隱私政策處理。您在 Telegram 關閉訊息預覽的對話不寫內容，設為隱藏的帳號只提醒「你有新訊息」。您可以隨時關閉。
   - 轉送伺服器沒有資料庫。它的執行紀錄只有通知的類別（例如好友、群組、頻道）與送出結果，不含帳號、名稱、訊息內容或推播代碼。
   - 關掉開關時，App 會向 Telegram 取消目前帳號的登記；其他帳號在下次切換到它時取消。
 
@@ -46,7 +47,7 @@
 - **機器人小程式（Mini App）與付款頁**：只有在您點選機器人的按鈕、選單、小程式連結或選單入口（例如錢包等由 Telegram 提供的入口）時，本應用才會在內建瀏覽器開啟該機器人的網頁；第一次開啟某個小程式連結前會先請您確認。開啟時 Telegram 會把您的帳號識別碼、名稱、用戶名與語言等基本資料提供給該小程式；您在網頁中輸入或傳送的資料由該機器人 / 網站經營者依其政策處理，與開發者及 Telegram 無關。付款資料（如卡號）只輸入在付款服務商的網頁，本應用不保存。
 - **系統掃碼（Scan Kit）**：掃描 QR Code 使用 HarmonyOS 系統掃碼畫面，本應用只取得掃描結果的文字；用於登入桌面 / 網頁版時，會在您確認後交由 Telegram 處理。
 - **Telegram 贊助訊息**：頻道、機器人對話與搜尋結果裡，可能會出現標示「贊助」「推薦」或「廣告」的內容（鴻蒙版 2.0.0、Android 與 Windows 版 0.52.0 起）。這是 Telegram 官方的廣告，由 Telegram 決定要不要顯示、顯示哪一則，也是 Telegram 要求所有第三方客戶端都要支援的功能；開發者不提供、不挑選這些廣告，也沒有收入。您看到、點選或檢舉其中一則時，本應用會依 Telegram 的規定把這件事告訴 Telegram（不會告訴開發者或廣告商），依 Telegram 的隱私權政策處理；廣告連到外部網站時，會先顯示網址並請您確認才開啟，開啟後適用該網站的政策。
-- **華為推播（Push Kit）與 Cloudflare**：只有您打開「離線通知」時才使用。華為負責把「你有新訊息」送到您的手機，依華為的隱私政策處理；轉送伺服器架設在 Cloudflare Workers 上。
+- **華為推播（Push Kit）與 Cloudflare**：只有您打開「離線通知」時才使用。華為負責把「你有新訊息」（打開「顯示完整內容」時為對話名稱、寄件者與訊息預覽）送到您的手機，依華為的隱私政策處理；轉送伺服器架設在 Cloudflare Workers 上。
 - 本應用**不含**廣告 SDK、分析 SDK 或任何追蹤元件。
 
 ### 4. 權限用途
@@ -156,8 +157,9 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 - **Crash reports (HarmonyOS version, from 2.0.0)**: if the App crashes or stops responding, the system hands the cause to the App the next time it opens. The App shows it to you and keeps the most recent one. It contains only the error, the code location, the App and system versions and the device model, and stays on your device; the developer sees it only if you tap "Copy" and send it yourself.
 - **Offline notifications (HarmonyOS version, from 2.0.0, off by default)**: used only if you turn them on in Settings → Notifications.
   - When on, the App encrypts the notification decryption key, this phone's Huawei push token and matching codes calculated from the user IDs of your mutual contacts (not the list itself), puts them into a push address and registers it with Telegram. Only the developer's relay server can decrypt that address.
-  - While the App is closed, Telegram sends encrypted notifications (which contain the chat name, sender and message preview) to the relay. The relay briefly decrypts each one in memory, only to tell whether it is a chat message from a friend or a group, then discards it immediately. It is not stored and not used for anything else.
-  - Only matching ones result in a "You have new messages" alert sent through Huawei Push, without the chat name, sender or message text.
+  - While the App is closed, Telegram sends encrypted notifications (which contain the chat name, sender and message preview) to the relay. The relay briefly decrypts each one in memory, only to tell whether it is a chat message from a friend or a group (and, if you separately turn on "Show full content", to write the notification text; see below), then discards it immediately. It is not stored and not used for anything else.
+  - Only matching ones result in a "You have new messages" alert sent through Huawei Push, by default without the chat name, sender or message text.
+  - **Show full content (from 2.1.0, off by default)**: used only if you separately turn it on under offline notifications and tap "Turn on" in the explanation dialog. When it is on, matching notifications carry the chat name, sender and message preview in readable form through the relay server and Huawei Push to your phone. The relay still does not store or log the content; Huawei handles it under its own privacy policy. Chats for which you turned off message previews in Telegram show no message text, and hidden accounts only say "You have new messages". You can turn it off at any time.
   - The relay has no database. Its logs contain only the notification category (such as friend, group or channel) and the delivery result, never accounts, names, message contents or push tokens.
   - When you turn it off, the App removes the current account's registration with Telegram; other accounts are removed the next time you switch to them.
 
@@ -169,7 +171,7 @@ mizusalon ("the App") is a third-party Telegram client for HarmonyOS NEXT. It is
 - **Bot Mini Apps and payment pages**: only when you tap a bot's button, menu, Mini App link or a menu entry provided by Telegram (such as a wallet), the App opens that bot's web page in an in-app browser. You are asked to confirm before a Mini App link is opened for the first time. When it opens, Telegram provides that Mini App with basic account data such as your account identifier, name, username and language. Anything you enter or send there is handled by that bot or website operator under its own policy, not by the developer or Telegram. Payment details (such as card numbers) are entered only on the payment provider's page and are not stored by the App.
 - **System QR scanner (Scan Kit)**: QR scanning uses the HarmonyOS system scanner, and the App only receives the decoded text. When used to sign in to Telegram Desktop or Web, it is passed to Telegram only after you confirm.
 - **Telegram sponsored messages**: channels, bot chats and search results may show items marked "Sponsored", "Recommended" or "Ad" (since version 2.0.0 on HarmonyOS and 0.52.0 on Android and Windows). They are Telegram's own ads: Telegram decides whether to show one and which one, and requires every third-party client to support them. The developer does not supply or choose them and earns nothing from them. When you see, tap or report one, the App tells Telegram so, as Telegram requires (it does not tell the developer or the advertiser), and Telegram handles this under its Privacy Policy. If an ad leads to an external website, the App shows the address and asks you to confirm before opening it; that site's own policy then applies.
-- **Huawei Push Kit and Cloudflare**: used only when you turn on offline notifications. Huawei delivers the "You have new messages" alert to your phone under its own privacy policy; the relay server runs on Cloudflare Workers.
+- **Huawei Push Kit and Cloudflare**: used only when you turn on offline notifications. Huawei delivers the "You have new messages" alert (or, with "Show full content" on, the chat name, sender and message preview) to your phone under its own privacy policy; the relay server runs on Cloudflare Workers.
 - The App contains **no** advertising SDK, analytics SDK or tracking component.
 
 ### 4. Permissions
